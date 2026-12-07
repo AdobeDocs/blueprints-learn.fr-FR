@@ -31,7 +31,7 @@ Dans les étapes suivantes, vous allez créer l’audience que vous souhaitez ci
 ![Créer un libellé d&#39;audience défini sur Lignes actives avec Apple](assets/build-an-audience-set-label.png)
 
 
-## Sélectionner la dimension de ciblage
+## Dimension de ciblage Select
 
 L’étape suivante consiste à sélectionner la **dimension de ciblage** (c’est-à-dire la table sur laquelle vous souhaitez effectuer une requête). Procédez comme suit :
 
@@ -41,7 +41,7 @@ L’étape suivante consiste à sélectionner la **dimension de ciblage** (c’e
 
 2. Dans la fenêtre contextuelle, recherchez et sélectionnez la table nommée **dep-rel : Customer Line**, puis cliquez sur le bouton **Confirmer**.
 
-![Sélectionnez le tableau dep-rel : Customer Line et cliquez sur Confirmer](assets/build-an-audience-select-customer-line-table.png)
+![Select dans le tableau dep-rel : Customer Line et cliquez sur Confirmer](assets/build-an-audience-select-customer-line-table.png)
 
 >[!NOTE]
 >
@@ -93,7 +93,7 @@ Il est maintenant temps d’écrire la logique de l’audience à l’aide des a
 
 1. Cliquez sur le bouton **Ajouter une condition** et sélectionnez le schéma **dep-rel:** **Product \[Lookup]** en cliquant sur l’icône **>**
 
-   ![Sélectionnez le schéma dep-rel : [Recherche de produit] en cliquant sur l’icône >](assets/build-an-audience-select-product-lookup-schema.png)
+   ![Select du schéma dep-rel : [Recherche de produit] en cliquant sur l’icône >](assets/build-an-audience-select-product-lookup-schema.png)
 
 
 2. Recherchez le champ nommé **Marque**, cliquez sur les trois points et sélectionnez **Répartition des valeurs**
@@ -102,9 +102,9 @@ Il est maintenant temps d’écrire la logique de l’audience à l’aide des a
 
 
 
-3. Notez les différentes valeurs. Vous voulez uniquement `Apple` et heureusement, il n&#39;a pas 100 orthographes différentes. Cliquez sur le champ **Apple** pour le sélectionner, puis cliquez sur le bouton **Sélectionner un attribut et une valeur** en haut à droite.
+3. Notez les différentes valeurs. Vous voulez uniquement `Apple` et heureusement, il n&#39;a pas 100 orthographes différentes. Cliquez sur le champ **Apple** pour le sélectionner, puis cliquez sur le bouton **Attribut et valeur de Select** en haut à droite.
 
-   ![Valeur Apple sélectionnée avec le bouton Sélectionner un attribut et une valeur](assets/build-an-audience-select-apple-attribute-value.png)
+   ![Valeur Apple sélectionnée avec l’attribut Select et le bouton de valeur](assets/build-an-audience-select-apple-attribute-value.png)
 
    >[!NOTE]
    >
