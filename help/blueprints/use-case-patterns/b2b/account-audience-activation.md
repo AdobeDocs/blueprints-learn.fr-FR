@@ -106,7 +106,7 @@ Les indicateurs de performance clés suivants permettent de mesurer le succès d
 Les applications suivantes sont utilisées pour implémenter ce modèle de cas d’utilisation.
 
 - **[!DNL Real-Time CDP]B2B edition** - Plateforme principale pour l’unification des profils de compte, la résolution des identités B2B, l’évaluation des audiences de compte, la configuration de destination spécifique au B2B et l’activation des audiences de compte
-- **[!DNL Adobe Experience Platform](AEP)** — Infrastructure de base pour la modélisation des données XDM B2B, l’ingestion de données à partir de sources d’automatisation CRM et marketing, le service d’identités et la gouvernance
+- **[!DNL Adobe Experience Platform] (AEP)** — Infrastructure de base pour la modélisation des données XDM B2B, l’ingestion de données à partir de sources d’automatisation CRM et marketing, le service d’identités et la gouvernance
 - **[!DNL Marketo Engage]** - Destination d’automatisation du marketing B2B par Principal pour les programmes d’entretien des prospects, la notation et l’exécution de campagnes alimentés par les audiences de compte activées
 
 ## Documentation connexe
