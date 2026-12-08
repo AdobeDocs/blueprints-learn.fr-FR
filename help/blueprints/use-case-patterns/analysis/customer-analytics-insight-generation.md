@@ -15,7 +15,7 @@ ht-degree: 3%
 ---
 # Génération de Customer Analytics et d’insight
 
-Ce guide décrit le modèle de cas d’utilisation de génération de customer analytics et insight, qui connecte [!DNL Adobe Experience Platform] jeux de données à [!DNL Customer Journey Analytics] pour créer des vues de données, des espaces de travail d’analyse de structure libre, des mesures calculées, des tableaux de bord et des cartes de performance mobiles, ainsi que pour publier éventuellement des audiences définies par CJA vers [!DNL Adobe Experience Platform] pour activation.
+Ce guide décrit le modèle de cas d’utilisation de génération de customer analytics et insight, qui connecte [!DNL Adobe Experience Platform] jeux de données à [!DNL Customer Journey Analytics] pour créer des vues de données, des espaces de travail d’analyse de structure libre, des mesures calculées, des tableaux de bord et des cartes de performance mobiles, et pour publier éventuellement des audiences définies par CJA sur [!DNL Adobe Experience Platform] pour activation.
 
 Il est conçu pour les architectes de solutions, les techniciens marketing et les ingénieurs d’implémentation qui ont besoin de comprendre le rôle de ce modèle, les objectifs commerciaux qu’il prend en charge, les cas d’utilisation tactiques qu’il permet et les applications Adobe impliquées.
 
@@ -23,15 +23,15 @@ Contrairement aux autres modèles de la taxonomie qui se concentrent sur l’act
 
 ## Modèle de cas d’utilisation
 
-**Customer Analytics et génération d’insight**
+**Génération de Customer Analytics et insight**
 
 Créez des espaces de travail d’analyse cross-canal, des mesures calculées et des tableaux de bord pour comprendre le comportement des clients et clientes et les performances des campagnes.
 
-**Plan d’exécution :** Connexion aux données > Configuration des vues de données > Analyse Workspace > Publication sur tableau de bord
+**Plan d&#39;exécution :** Connexion de données > Configuration de la vue de données > Analyse Workspace > Publication sur tableau de bord
 
 ## Présentation du cas d’utilisation
 
-Les entreprises doivent comprendre le comportement des clients sur l’ensemble des canaux, les performances des campagnes, l’endroit où les clients chutent dans leurs parcours, le contenu qui résonne et la manière dont les différents segments sont conservés au fil du temps. La génération de Customer Analytics et d’insight répond à ce besoin en connectant les données cross-canal riches en [!DNL Adobe Experience Platform] à [!DNL Customer Journey Analytics], où les analystes peuvent créer des espaces de travail à structure libre, créer des mesures personnalisées, configurer des modèles d’attribution et publier des tableaux de bord à l’intention des parties prenantes.
+Les entreprises doivent comprendre le comportement des clients sur l’ensemble des canaux, les performances des campagnes, l’endroit où les clients chutent dans leurs parcours, le contenu qui résonne et la manière dont les différents segments sont conservés au fil du temps. La génération de Customer Analytics et d’insight répond à ce besoin en connectant les données cross-canal riches dans [!DNL Adobe Experience Platform] à [!DNL Customer Journey Analytics], où les analystes peuvent créer des espaces de travail à structure libre, créer des mesures personnalisées, configurer des modèles d’attribution et publier des tableaux de bord à l’intention des parties prenantes.
 
 Ce modèle s’adresse à plusieurs audiences : les analystes marketing qui ont besoin d’une analyse exploratoire approfondie, les responsables de campagne qui ont besoin de tableaux de bord des performances, les chefs de produit qui ont besoin d’informations sur l’engagement et la rétention et les cadres qui ont besoin de cartes de performance d’un coup d’œil. L’approche de mise en œuvre varie en fonction de l’objectif analytique principal : mesure des performances de la campagne, analyse de parcours cross-canal, activation d’audience basée sur une analyse ou informations guidées sur les produits.
 
@@ -43,7 +43,7 @@ Les objectifs commerciaux suivants sont pris en charge par ce modèle de cas d�
 
 Améliorez les fonctionnalités de création de rapports pour obtenir des informations marketing plus rapides et plus exploitables grâce à des tableaux de bord unifiés et des outils en libre-service.
 
-- **KPI : Efficacité** productivité
+- **KPI :** Efficacité, productivité
 
 Consultez [Amélioration des analyses et des rapports](/help/blueprints/business-objectives/analytics-insights/improve-analytics-reporting.md) pour plus d’informations sur cet objectif commercial.
 
@@ -51,7 +51,7 @@ Consultez [Amélioration des analyses et des rapports](/help/blueprints/business
 
 Donnez aux équipes les moyens d’utiliser des analyses en libre-service, des informations sur les clients en temps réel et des prédictions basées sur l’IA pour orienter la stratégie.
 
-- **KPI : Efficacité** productivité
+- **KPI :** Efficacité, productivité
 
 Consultez [Activer la prise de décision pilotée par les données](/help/blueprints/business-objectives/analytics-insights/enable-data-driven-decision-making.md) pour plus d’informations sur cet objectif commercial.
 
@@ -59,7 +59,7 @@ Consultez [Activer la prise de décision pilotée par les données](/help/bluepr
 
 Mesurez avec précision l’impact des points de contact, des canaux et des campagnes marketing sur les résultats de conversion et de chiffre d’affaires.
 
-- **KPI : Efficacité** revenus incrémentiels
+- **KPI :** efficacité, chiffre d’affaires incrémentiel
 
 Consultez [Amélioration de l’attribution marketing](/help/blueprints/business-objectives/analytics-insights/improve-marketing-attribution.md) pour plus d’informations sur cet objectif commercial.
 
@@ -67,9 +67,9 @@ Consultez [Amélioration de l’attribution marketing](/help/blueprints/business
 
 Optimisez l’allocation du budget marketing en identifiant les canaux et les campagnes qui offrent le meilleur retour.
 
-- **KPI : Efficacité** revenus incrémentiels
+- **KPI :** efficacité, chiffre d’affaires incrémentiel
 
-Consultez [&#x200B; Optimiser les dépenses marketing et le retour sur investissement &#x200B;](/help/blueprints/business-objectives/cost-efficiency/optimize-marketing-spend-roi.md) pour plus d’informations sur cet objectif commercial.
+Voir [Optimiser les dépenses marketing et le retour sur investissement](/help/blueprints/business-objectives/cost-efficiency/optimize-marketing-spend-roi.md) pour plus d’informations sur cet objectif commercial.
 
 ## Exemples de cas d’utilisation tactiques
 
@@ -102,8 +102,8 @@ Les indicateurs de performance clés suivants permettent de mesurer le succès d
 
 Les applications suivantes sont utilisées dans ce modèle de cas d’utilisation.
 
-- **[!DNL Customer Journey Analytics] (CJA)** : connexions, vues de données, analyse de l’espace de travail, analyse guidée, mesures calculées, tableaux de bord, publication d’audiences et analyse de contenu
-- **[!DNL Adobe Experience Platform] (AEP)** : lac de données, jeux de données, schémas XDM, données de profil et d’événement qui alimentent les connexions CJA
+- **[!DNL Customer Journey Analytics] (CJA)** — Connexions, vues de données, analyse de l’espace de travail, analyse guidée, mesures calculées, tableaux de bord, publication d’audience et analyse de contenu
+- **[!DNL Adobe Experience Platform] (AEP)** — Lac de données, jeux de données, schémas XDM, données de profil et d’événement qui alimentent les connexions CJA
 
 ## Documentation connexe
 

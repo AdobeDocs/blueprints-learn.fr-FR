@@ -17,12 +17,12 @@ Ce guide complet décrit le processus d’intégration de Marketo Engage à Adob
 ## Cas d’utilisation
 
 * **Créer et gérer des groupes d’achats** : utilisez l’IA générative pour assembler et gérer des groupes d’achats dans les comptes cibles, en assurant une couverture complète des principales parties prenantes
-* **Automatiser l’affectation des membres** : affectez automatiquement des membres aux rôles des groupes d’achats en fonction de critères définis, tels que la consommation de contenu et les données CRM
-* Parcours personnalisés **: concevez et visualisez des parcours à plusieurs étapes adaptés à chaque groupe d’achats et membre en fonction de son rôle, de son compte, de l’intérêt du produit et de l’étape de son cycle de vie**
-* **Automatisation en temps réel** : automatisez la progression des comptes et des groupes d’achats par le biais de parcours avec des déclencheurs d’engagement en temps réel et le score de qualification
-* **&#x200B;**&#x200B;: engagez des groupes d&#39;achats sur plusieurs canaux, notamment les e-mails, les SMS, les publicités, le chat, les événements et les webinaires, afin de rationaliser la génération et la qualification de la demande
+* **Automatiser l&#39;affectation de membres** : affectez automatiquement des membres à des rôles de groupe d&#39;achat en fonction de critères définis, tels que la consommation de contenu et les données CRM
+* **Parcours personnalisés** : concevez et visualisez des parcours à plusieurs étapes adaptés à chaque groupe d’achats et membre en fonction de son rôle, de son compte, de l’intérêt du produit et de l’étape de son cycle de vie
+* **Automatisation en temps réel** : automatisez la progression des comptes et des groupes d’achats par le biais de parcours avec des déclencheurs d’engagement en temps réel et un score de qualification
+* **Cross-Channel Engagement** : engagez des groupes d’achats sur plusieurs canaux, notamment les e-mails, les SMS, les publicités, le chat, les événements et les webinaires, afin de rationaliser la génération et la qualification de la demande
 * **Informations basées sur l’IA** : utilisez les informations basées sur l’IA pour optimiser la diffusion de contenu et les stratégies d’engagement pour les acheteurs individuels et les groupes d’achats entiers
-* **Activation des données unifiées** : activez les listes de comptes unifiées d’Adobe Real-Time Customer Data Platform afin de fournir les données les plus récentes et complètes pour la création et la gestion des groupes d’achats
+* **Activation des données unifiées** : activez les listes de comptes unifiées à partir d’Adobe Real-Time Customer Data Platform afin de fournir les données les plus récentes et complètes pour la création et la gestion des groupes d’achats
 * **Enhanced Collaboration** : coordonner les efforts de marketing et de vente pour créer des opportunités de vente plus précises et accélérer la création de pipelines
 
 ## Applications
@@ -35,41 +35,41 @@ Ce guide complet décrit le processus d’intégration de Marketo Engage à Adob
 
 | Intégration | Description |
 | :-- | :--- |
-| [Connecteur &#x200B;](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) | Adobe Experience Platform facilite l’ingestion des données à partir de Marketo et offre des fonctionnalités pour structurer, étiqueter et améliorer les données à l’aide de ses services. |
+| [Connecteur Marketo Engage](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) | Adobe Experience Platform facilite l’ingestion des données à partir de Marketo et offre des fonctionnalités pour structurer, étiqueter et améliorer les données à l’aide de ses services. |
 | [Journey Optimizer B2B Edition - Actions de Marketo Engage](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/account-journeys/journey-nodes/action-nodes#marketo-engage-actions) | Synchronisez Account-Based Marketing dans Journey Optimizer B2B Edition avec les efforts basés sur les prospects dans Marketo Engage à l’aide d’actions basées sur les personnes pour gérer les appartenances aux listes et demander des campagnes. |
 
 ## Étapes de mise en œuvre
 
 1. Installez les schémas et les espaces de noms B2B à l’aide de l’une des options suivantes :
-   * Utiliser la collection [&#128279;](https://github.com/adobe/experience-platform-postman-samples/tree/master/Postman%20Collections/CDP%20Namespaces%20and%20Schemas%20Utility){target="_blank"}
-   * Utilisation de [modèles](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/ui-tutorials/templates) dans l’interface utilisateur de Platform
+   * Utiliser la [collection Postman](https://github.com/adobe/experience-platform-postman-samples/tree/master/Postman%20Collections/CDP%20Namespaces%20and%20Schemas%20Utility){target="_blank"}
+   * Utiliser [modèles](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/ui-tutorials/templates) dans l’interface utilisateur de Platform
 1. Créez des schémas relationnels selon les besoins pour représenter les entités commerciales, telles que les achats, les licences ou les enregistrements d’événement pour la prise de décision par parcours et la personnalisation des e-mails.
-1. Terminez la [configuration XDM](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/admin/xdm-field-management/xdm-field-management){target="_blank"}.
-   * Passez en revue l’ensemble des champs XDM standard sélectionnés par défaut dans Journey Optimizer B2B Edition, également appelés _champs gérés_. Consultez l’ensemble des champs gérés en accédant à Configuration XDM dans **[!UICONTROL Administration]** > **[!UICONTROL Configurations]**.
-     * Sélectionnez l’onglet **[!UICONTROL Standard]**, puis cliquez sur **[!UICONTROL Modifier les champs gérés]** pour XDM Individual Profile et XDM Business Account.
-     * Sélectionnez l’option **[!UICONTROL Afficher uniquement les champs sélectionnés]** pour afficher la liste actuelle des champs sélectionnés.
+1. Effectuez la [configuration XDM](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/admin/xdm-field-management/xdm-field-management){target="_blank"}.
+   * Examinez l’ensemble des champs XDM standard sélectionnés par défaut dans Journey Optimizer B2B Edition, également appelés _champs gérés_. Vérifiez l’ensemble des champs gérés en accédant à Configuration XDM dans **[!UICONTROL Administration]** > **[!UICONTROL Configurations]**.
+     * Select l’onglet **[!UICONTROL Standard]**, puis cliquez sur **[!UICONTROL Modifier les champs gérés]** pour XDM Individual Profile et XDM Business Account.
+     * Select l&#39;option **[!UICONTROL Afficher uniquement les champs sélectionnés]** pour afficher la liste actuelle des champs sélectionnés.
      * Ajoutez ou supprimez des champs selon vos besoins.
        * `workEmail.address` est obligatoire dans le jeu de données Personne.
-       * `accountName` est obligatoire dans le jeu de données Compte.
-   * Configurez l’ensemble des champs XDM à utiliser pour les actions _Mettre à jour le profil de la personne_ et _Mettre à jour le profil du compte_ dans parcours. Ces champs sont également appelés _champs modifiables_.
+       * `accountName` est obligatoire dans le jeu de données du compte.
+   * Configurez l’ensemble des champs XDM que vous souhaitez utiliser pour les actions _Mettre à jour le profil de la personne_ et _Mettre à jour le profil du compte_ dans parcours. Ces champs sont également appelés _champs modifiables_.
      * dans l’onglet _[!UICONTROL Standard]_, cliquez sur **[!UICONTROL Modifier les champs modifiables]** pour XDM Individual Profile et XDM Business Account.
-     * Sélectionnez le schéma, le jeu de données et les champs à mettre à jour.
+     * Select le schéma, le jeu de données et les champs à mettre à jour.
    * Configurez les schémas relationnels et les champs que vous souhaitez utiliser dans les parcours.
-     * Sélectionnez l’onglet **[!UICONTROL Relationnel]**, puis cliquez sur **[!UICONTROL Sélectionner le schéma XDM relationnel]**.
-     * Sélectionnez le schéma, l’espace de noms et les champs à utiliser.
+     * Select l’onglet **[!UICONTROL Relationnel]**, puis cliquez sur **[!UICONTROL Schéma XDM relationnel Select]**.
+     * Select le schéma, l’espace de noms et les champs que vous souhaitez utiliser.
    * Configurez les événements d’expérience que vous souhaitez utiliser dans les parcours.
-     * Sélectionnez l’onglet **[!UICONTROL Événements]**, puis cliquez sur **[!UICONTROL Sélectionner un événement d’expérience]**.
-     * Sélectionnez l’événement d’expérience et les champs que vous souhaitez utiliser.
-1. Configurez le connecteur source [&#128279;](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo).
+     * Select dans l’onglet **[!UICONTROL Événements]**, puis cliquez sur **[!UICONTROL Événement d’expérience Select]**.
+     * Événement d’expérience Select et champs à utiliser.
+1. Configurez le [connecteur source Marketo Engage](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo).
    * Utilisez le dictionnaire de données pour définir le [mappage d’importation](https://experienceleague.adobe.com/fr/docs/experience-platform/data-prep/ui/mapping#import-mapping) pour le connecteur source.
    * Il est recommandé de ne pas activer le profil avant de prendre en compte les [considérations d’implémentation](#implementation-considerations).
    * Il est également recommandé d’ingérer Personnes, Entreprises, Opportunités et Activités au minimum, car ces objets sont les plus utiles lors de la création des audiences de votre compte.
-1. Implémentez des [règles de liaison de graphiques d’identités](https://experienceleague.adobe.com/fr/docs/experience-platform/identity/features/identity-graph-linking-rules/overview) pour les personnes :
+1. Implémentez [des règles de liaison de graphiques d’identités](https://experienceleague.adobe.com/fr/docs/experience-platform/identity/features/identity-graph-linking-rules/overview) pour les personnes :
    * Définir comment les enregistrements de personne sont liés à l’aide d’espaces de noms d’identité.
    * Configurez les espaces de noms d’identité et les règles d’assemblage d’identités dans Experience Platform.
    * Validez la liaison à l’aide des exemples de données Personne et des outils de prévisualisation.
-1. Activez les jeux de données Personne, Entreprises, Opportunités et Activités pour les [profils](https://experienceleague.adobe.com/fr/docs/experience-platform/catalog/datasets/user-guide#enable-profile)
-1. Définir votre première audience [compte](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/audiences/account-audience-overview)
+1. Activez les jeux de données Personne, Entreprises, Opportunités et Activités pour [profils](https://experienceleague.adobe.com/fr/docs/experience-platform/catalog/datasets/user-guide#enable-profile)
+1. Définir votre première audience de [compte](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/audiences/account-audience-overview)
 1. Utilisez l’audience du compte pour définir un [groupe d’achat](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview) ou un [parcours de compte](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/account-journeys/journey-overview).
    * Lorsqu’un compte est qualifié pour l’audience du compte, la tâche de groupe d’achats s’exécute quotidiennement pour créer des groupes d’achats et affecter des rôles aux personnes associées dès que l’audience est mise à jour.
    * En outre, la maintenance du groupe d&#39;achat s&#39;effectue tous les vendredis à minuit CT. Ce processus hebdomadaire gère les mises à jour, comme la suppression des membres qui ne sont plus qualifiés ou l’ajout de membres nouvellement qualifiés qui n’ont pas été capturés lors de la mise à jour initiale de l’audience.
@@ -78,15 +78,15 @@ Ce guide complet décrit le processus d’intégration de Marketo Engage à Adob
 
 Pour rationaliser l’implémentation et assurer la compatibilité avec Adobe Journey Optimizer B2B Edition, la configuration suivante est recommandée :
 
-* **Utiliser les champs d’identité par défaut :**
+* **Utiliser les champs d&#39;identité par défaut :**
   * _e-mail_ et _b2b_ person_ doivent être conservés en tant que champs d’identité dans le schéma Personne pour prendre en charge le regroupement d’identités et l’activation de l’audience.
 * **Utilisez les mappages par défaut pour le connecteur Source Marketo :**
   * Tirez parti des mappages de champs prêts à l’emploi fournis par Adobe pour simplifier l’ingestion des données et réduire la surcharge de configuration.
-* **Utiliser les mappages par défaut pour AJO B2B:**
-  * Adoptez les [mappages de champs standard](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/admin/xdm-field-management/field-mapping) pour Journey Optimizer B2B Edition afin d’assurer la compatibilité avec la logique de groupe d’achats et l’orchestration des parcours.
-* **Bloquer les mises à jour des champs sur tous les champs à l’exception des e-mails :**
-  * Dans Marketo Engage, configurez la gestion des champs pour [bloquer les mises à jour](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/field-management/block-updates-to-a-field) à partir de Adobe Experience Platform pour tous les champs à l’exception des champs _e-mail_. Cela permet de maintenir l’intégrité des données tout en activant la résolution d’identité.
-* **Implémenter des règles de liaison d’identité en utilisant l’e-mail comme espace de noms d’identité unique**
+* **Utiliser les mappages par défaut pour AJO B2B :**
+  * Adoptez les [mappages de champs standard](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/admin/xdm-field-management/field-mapping) pour Journey Optimizer B2B Edition afin d’assurer la compatibilité avec la logique de groupe d’achat et l’orchestration des parcours.
+* **Bloquez les mises à jour des champs sur tous les champs à l&#39;exception des e-mails :**
+  * Dans Marketo Engage, configurez la gestion des champs pour [bloquer les mises à jour](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/field-management/block-updates-to-a-field) de Adobe Experience Platform pour tous les champs à l’exception des _e-mails_. Cela permet de maintenir l’intégrité des données tout en activant la résolution d’identité.
+* **Implémenter des règles de liaison d&#39;identité en utilisant l&#39;e-mail comme espace de noms d&#39;identité unique**
   * Configurez les [règles de liaison de graphiques d’identités](https://experienceleague.adobe.com/fr/docs/experience-platform/identity/features/identity-graph-linking-rules/overview) dans Adobe Experience Platform pour utiliser _e-mail_ explicitement comme espace de noms d’identité unique. Ces règles garantissent que les profils sont regroupés avec précision entre les sources de données où _e-mail_ est présent, ce qui permet une résolution d’identité robuste. En suivant les bonnes pratiques d’Adobe, définissez des règles de liaison qui donnent la priorité aux e-mails en tant qu’identifiant stable et global unique afin de conserver un graphique d’identités cohérent et conforme à la confidentialité.
     Cette configuration offre un équilibre entre la facilité de déploiement et la gouvernance des données, garantissant ainsi une base fiable pour orchestrer les parcours B2B.
 
@@ -96,11 +96,11 @@ Lors de la mise en œuvre d’Adobe Journey Optimizer B2B Edition, il est essent
 
 ### Points clés
 
-* **Combinaison d’identités** : la plateforme regroupe les identités à l’aide d’identifiants par défaut tels que l’identifiant Marketo, l’identifiant CRM ou l’adresse e-mail. Cela permet de créer un profil complet en fusionnant des données provenant de différentes sources.
-* **Risques potentiels** : l’utilisation de l’e-mail comme identifiant pour l’assemblage peut entraîner un effondrement involontaire de l’identité. Cela signifie que différentes personnes partageant la même adresse e-mail peuvent être fusionnées de manière incorrecte en un seul profil. Cet effondrement de l’identité peut avoir un impact négatif sur la précision des données CRM et compromettre leur intégrité.
-* **Stratégie de fusion** : B2B CDP utilise une stratégie de fusion temporelle, où la dernière date de dernière mise à jour (lastUpdatedDate) pour un attribut de profil particulier est utilisée. Cette stratégie permet de s’assurer que les données les plus récentes sont reflétées dans le profil.
-* **Considérations relatives aux e-mails** : il est essentiel d’évaluer minutieusement l’utilisation des e-mails en tant qu’identifiant pour la fusion de fragments de profil. Bien que cela puisse être bénéfique, le risque d&#39;effondrement de l&#39;identité doit être soigneusement considéré par rapport aux avantages. Un inconvénient est que sans e-mail comme identifiant, l’appartenance à une audience externe créée par AJO B2B ne s’intègre pas au profil existant.
-* **Intégration d’une personne Marketo** : AJO B2B utilise la personne Marketo avec l’ID de lead le plus bas lorsque plusieurs enregistrements Marketo fusionnent en un seul profil.
+* **Assemblage d’identités** : la plateforme assemble les identités à l’aide des identifiants par défaut tels que l’identifiant Marketo, l’identifiant CRM ou l’adresse e-mail. Cela permet de créer un profil complet en fusionnant des données provenant de différentes sources.
+* **Risques potentiels** : l’utilisation de l’e-mail comme identifiant pour le groupement peut entraîner un effondrement involontaire de l’identité. Cela signifie que différentes personnes partageant la même adresse e-mail peuvent être fusionnées de manière incorrecte en un seul profil. Cet effondrement de l’identité peut avoir un impact négatif sur la précision des données CRM et compromettre leur intégrité.
+* **Stratégie de fusion** : B2B CDP utilise une stratégie de fusion temporelle, dans laquelle la dernière date de mise à jour (lastUpdatedDate) pour un attribut de profil particulier est utilisée. Cette stratégie permet de s’assurer que les données les plus récentes sont reflétées dans le profil.
+* **Considérations relatives à l’e-mail** : il est essentiel d’évaluer minutieusement l’utilisation de l’e-mail comme identifiant pour la fusion de fragments de profil. Bien que cela puisse être bénéfique, le risque d&#39;effondrement de l&#39;identité doit être soigneusement considéré par rapport aux avantages. Un inconvénient est que sans e-mail comme identifiant, l’appartenance à une audience externe créée par AJO B2B ne s’intègre pas au profil existant.
+* **Intégration d’une personne Marketo** : le B2B d’AJO utilise la personne Marketo avec l’ID de lead le plus bas lorsque plusieurs enregistrements Marketo fusionnent en un seul profil.
 
 En gardant ces points à l’esprit, vous pouvez prendre des décisions éclairées sur la manière de configurer l’assemblage des identités dans Adobe Journey Optimizer B2B Edition, afin de garantir des profils client précis et fiables.
 
@@ -126,7 +126,7 @@ Cette requête renvoie le nombre d’enregistrements de personne à fusionner da
 >[!NOTE]
 >
 >La table du jeu de données marketo_person_ajo_b2b est utilisée pour fournir un exemple complet de la manière d’utiliser le jeu de données Personne de Marketo.
->Le jeu de données de votre sandbox se trouve dans l’espace de travail [Jeux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/catalog/datasets/user-guide).
+>Le jeu de données de votre sandbox figure dans l’espace de travail [Jeux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/catalog/datasets/user-guide).
 
 ```sql
 select
@@ -156,7 +156,7 @@ from
 
 #### Adresses e-mail avec enregistrements en double
 
-Cette requête renvoie les e-mails avec le plus grand nombre d’enregistrements en double dans le jeu de données.  Cette liste peut être utilisée pour vérifier certains de ces enregistrements afin de mieux comprendre l’impact de la liaison des identités sur Marketo et CRM.  Consultez la [&#x200B; présentation d’Identity Service &#x200B;](https://experienceleague.adobe.com/fr/docs/experience-platform/identity/home) pour plus d’informations sur le fonctionnement de la liaison d’identités.
+Cette requête renvoie les e-mails avec le plus grand nombre d’enregistrements en double dans le jeu de données.  Cette liste peut être utilisée pour vérifier certains de ces enregistrements afin de mieux comprendre l’impact de la liaison des identités sur Marketo et CRM.  Consultez la [présentation d’Identity Service](https://experienceleague.adobe.com/fr/docs/experience-platform/identity/home) pour plus d’informations sur le fonctionnement de la liaison d’identités.
 
 ```sql
 select
@@ -197,7 +197,7 @@ Après votre analyse, si vous déterminez que l’e-mail n’est pas un champ va
 
 #### Bloquer les mises à jour depuis Adobe Experience Platform
 
-Si le maintien de l’e-mail en tant que champ d’identité est préférable pour vos cas d’utilisation, il existe une option permettant de [bloquer les mises à jour des champs](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/field-management/block-updates-to-a-field) provenant d’AJO B2B et permettant à AJO B2B de s’exécuter principalement sur les données Marketo.
+Si le maintien de l’e-mail en tant que champ d’identité est préférable pour vos cas d’utilisation, il existe l’option de [bloquer les mises à jour des champs](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/field-management/block-updates-to-a-field) provenant d’AJO B2B et permettant à AJO B2B de s’exécuter principalement sur les données Marketo.
 
 ## Garde-fous
 

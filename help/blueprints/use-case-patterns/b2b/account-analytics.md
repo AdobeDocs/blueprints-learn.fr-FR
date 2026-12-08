@@ -15,9 +15,9 @@ ht-degree: 2%
 ---
 # Analyses B2B
 
-Ce guide décrit le modèle de cas d’utilisation d’Analytics B2B, qui utilise [!DNL Customer Journey Analytics] ([!DNL CJA]) B2B edition et [!DNL Real-Time Customer Data Platform] ([!DNL RT-CDP]) B2B edition pour incorporer des informations au niveau du compte B2B dans l’analyse de parcours client cross-canal. Il est conçu pour les architectes de solutions, les techniciens marketing et les ingénieurs d’implémentation qui ont besoin de comprendre le rôle de ce modèle, les objectifs commerciaux qu’il prend en charge, les cas d’utilisation tactiques qu’il permet et les applications Adobe impliquées.
+Ce guide décrit le modèle de cas d’utilisation de l’analyse B2B, qui utilise [!DNL Customer Journey Analytics] ([!DNL CJA]) B2B edition et [!DNL Real-Time Customer Data Platform] ([!DNL RT-CDP]) B2B edition pour incorporer des informations au niveau du compte B2B dans l’analyse de parcours client cross-canal. Il est conçu pour les architectes de solutions, les techniciens marketing et les ingénieurs d’implémentation qui ont besoin de comprendre le rôle de ce modèle, les objectifs commerciaux qu’il prend en charge, les cas d’utilisation tactiques qu’il permet et les applications Adobe impliquées.
 
-B2B Analytics étend les fonctionnalités [!DNL CJA] standard avec des connexions basées sur les comptes, des conteneurs spécifiques au B2B (compte, compte global, opportunité, groupe d’achat) et des rapports au niveau du compte. Cette fonctionnalité permet aux entreprises d’analyser l’engagement marketing et commercial au niveau du compte, de suivre la progression des opportunités, de mesurer l’exhaustivité du groupe d’achats et d’attribuer le chiffre d’affaires aux points de contact marketing sur l’ensemble des cycles de vente B2B étendus.
+B2B Analytics étend les fonctionnalités [!DNL CJA] standard avec des connexions basées sur les comptes, des conteneurs spécifiques au B2B (compte, compte global, opportunité, groupe d’achats) et des rapports au niveau du compte. Cette fonctionnalité permet aux entreprises d’analyser l’engagement marketing et commercial au niveau du compte, de suivre la progression des opportunités, de mesurer l’exhaustivité du groupe d’achats et d’attribuer le chiffre d’affaires aux points de contact marketing sur l’ensemble des cycles de vente B2B étendus.
 
 ## Modèle de cas d’utilisation
 
@@ -43,7 +43,7 @@ Les objectifs commerciaux suivants sont pris en charge par ce modèle de cas d�
 
 Améliorez les fonctionnalités de création de rapports pour obtenir des informations marketing plus rapides et plus exploitables grâce à des tableaux de bord unifiés et des outils en libre-service. L’analyse B2B permet aux entreprises de consolider des données d’engagement au niveau du compte provenant de plusieurs sources dans un seul environnement analytique, offrant ainsi une visibilité cross-canal sur la manière dont les programmes marketing influencent le pipeline et le chiffre d’affaires.
 
-**KPI : Efficacité** productivité
+**KPI :** Efficacité, productivité
 
 [En savoir plus sur l’amélioration des analyses et des rapports](/help/blueprints/business-objectives/analytics-insights/improve-analytics-reporting.md)
 
@@ -51,7 +51,7 @@ Améliorez les fonctionnalités de création de rapports pour obtenir des inform
 
 Donnez aux équipes les moyens d’utiliser des analyses en libre-service, des informations sur les clients en temps réel et des prédictions basées sur l’IA pour orienter la stratégie. L’analyse au niveau des comptes dote les équipes marketing et commerciales des données nécessaires pour hiérarchiser les comptes, optimiser les stratégies d’engagement et s’aligner sur les opportunités de pipeline.
 
-**KPI : Efficacité** productivité
+**KPI :** Efficacité, productivité
 
 [En savoir plus sur comment activer la prise de décision pilotée par les données](/help/blueprints/business-objectives/analytics-insights/enable-data-driven-decision-making.md)
 
@@ -59,7 +59,7 @@ Donnez aux équipes les moyens d’utiliser des analyses en libre-service, des i
 
 Augmentez la qualité des prospects et accélérez la progression du pipeline grâce à la notation, à l’entretien et au suivi personnalisé. CJA B2B edition offre des intervalles de recherche en amont de 13 mois étendus, spécialement conçus pour les cycles de vente B2B, ce qui permet une attribution multipoint précise sur l’ensemble du parcours des comptes.
 
-**KPI : Efficacité** revenus incrémentiels
+**KPI :** efficacité, chiffre d’affaires incrémentiel
 
 [En savoir plus sur l’amélioration de la qualification et de la conversion des prospects](/help/blueprints/business-objectives/qualification-sales-b2b/improve-lead-qualification-conversion.md)
 
@@ -67,16 +67,16 @@ Augmentez la qualité des prospects et accélérez la progression du pipeline gr
 
 Les scénarios suivants illustrent la manière dont ce modèle peut être appliqué dans la pratique.
 
-- **Analyse de notation de l’engagement du compte** — Mesurez et classez les comptes par leur engagement agrégé sur le web, les e-mails, les événements et les interactions de contenu afin d’identifier les comptes à forte intention pour le suivi des ventes
+- **Analyse du score de l&#39;engagement du compte** — Mesurez et classez les comptes par engagement agrégé sur le web, les e-mails, les événements et les interactions de contenu afin d&#39;identifier les comptes à forte intention pour le suivi des ventes
 - **Suivi de l&#39;exhaustivité du groupe d&#39;achats** — Analysez la composition du groupe d&#39;achats sur les comptes pour identifier les lacunes dans la couverture des rôles et hiérarchisez l&#39;acquisition de leads pour les groupes d&#39;achats incomplets
-- **Corrélation des pipelines d’opportunités** — Corrélez les données d’engagement marketing avec la progression de la phase d’opportunité pour comprendre quelles campagnes et quels points de contact génèrent l’avancement du pipeline
-- **Attribution B2B multipoint** : appliquez des modèles d’attribution avec des intervalles de recherche en amont de 13 mois pour créditer les points de contact marketing sur l’ensemble du parcours d’achat B2B, du premier contact à l’expérience confirmée
-- **Mappage du parcours de compte** — Visualisez le parcours de compte cross-canal depuis la connaissance initiale jusqu’à la création et la fermeture de l’opportunité, en identifiant les chemins communs et les points de friction
-- **L’influence de la campagne sur le pipeline** — Mesurez la manière dont des campagnes spécifiques influencent la création du pipeline de compte, l’avancement des opportunités et la génération de revenus
-- **Progression de l’engagement du groupe d’achat** - Suivez l’évolution des scores d’engagement du groupe d’achat au fil du temps et corrélez les seuils d’engagement avec les résultats des opportunités
-- **Performances du contenu basé sur les comptes** — Analysez quelles ressources et rubriques de contenu correspondent à des segments de compte, des secteurs d’activité ou des rôles de groupe d’achat spécifiques
+- **Corrélation du pipeline d’opportunités** — Corrélez les données d’engagement marketing avec la progression de la phase d’opportunité pour comprendre quelles campagnes et quels points de contact génèrent l’avancement du pipeline
+- **Attribution B2B multipoint** — Appliquez des modèles d’attribution avec des intervalles de recherche en amont de 13 mois pour créditer les points de contact marketing sur l’ensemble du parcours d’achat B2B, du premier contact à l’expérience confirmée
+- **Mappage du parcours de compte** — Visualisez le parcours de compte cross-canal depuis la sensibilisation initiale jusqu’à la création et la fermeture de l’opportunité, en identifiant les chemins communs et les points de friction
+- **Influence de la campagne sur le pipeline** — Mesurez l’influence de campagnes spécifiques sur la création du pipeline de compte, l’avancement des opportunités et la génération de revenus
+- **Progression de l’engagement du groupe d’achat** — Suivez l’évolution des scores d’engagement du groupe d’achat au fil du temps et corrélez les seuils d’engagement avec les résultats des opportunités
+- **Performances du contenu basé sur le compte** — Analysez quelles ressources et rubriques de contenu correspondent à des segments de compte, des secteurs d&#39;activité ou des rôles de groupe d&#39;achat spécifiques
 - **Tableaux de bord d’alignement des ventes et du marketing** — Créez des tableaux de bord partagés qui offrent aux équipes marketing et commerciales une vue unifiée de l’engagement du compte, de l’intégrité du pipeline et de l’attribution des recettes
-- **Segmentation de compte pour l’activation** — Créez des segments B2B basés sur l’analyse au niveau du compte (par exemple, « comptes à fort engagement sans opportunités ouvertes ») et publiez-les pour l’activation en aval
+- **Segmentation du compte pour l’activation** — Créez des segments B2B basés sur l’analyse au niveau du compte (par exemple, « comptes à fort engagement sans opportunités ouvertes ») et publiez-les pour l’activation en aval
 
 ## Indicateurs clés de performance
 
@@ -97,8 +97,8 @@ Les indicateurs de performance clés suivants permettent de mesurer le succès d
 
 Les applications suivantes sont utilisées pour implémenter ce modèle de cas d’utilisation.
 
-- **[!DNL Customer Journey Analytics]B2B edition** — Fournit des connexions basées sur les comptes, des conteneurs de vues de données spécifiques au B2B, une analyse de l’espace de travail au niveau du compte, une analyse des groupes d’achats, une analyse des opportunités, une segmentation B2B et une attribution B2B avec des intervalles de recherche en amont étendus
-- **[!DNL Real-Time CDP]B2B edition** — Fournit la base de données B2B, y compris l’unification des profils de compte, la résolution des identités B2B, les classes de schéma B2B (compte, opportunité, groupe d’achat) et l’intégration [!DNL Marketo Engage] pour l’ingestion de données d’engagement B2B
+- **[!DNL Customer Journey Analytics]B2B edition** — Fournit des connexions basées sur un compte, des conteneurs de vues de données spécifiques au B2B, une analyse de l’espace de travail au niveau du compte, une analyse des groupes d’achats, une analyse des opportunités, une segmentation B2B et une attribution B2B avec des intervalles de recherche en amont étendus
+- **[!DNL Real-Time CDP]B2B edition** — Fournit la base de données B2B, y compris l’unification du profil de compte, la résolution d’identité B2B, les classes de schéma B2B (compte, opportunité, groupe d’achats) et l’intégration [!DNL Marketo Engage] pour l’ingestion de données d’engagement B2B
 
 ## Documentation connexe
 
