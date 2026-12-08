@@ -102,8 +102,8 @@ Les indicateurs de performance clés suivants permettent de mesurer le succès d
 
 Les applications suivantes sont utilisées dans ce modèle de cas d’utilisation.
 
-- **[!DNL Customer Journey Analytics](CJA)** — Connexions, vues de données, analyse de l’espace de travail, analyse guidée, mesures calculées, tableaux de bord, publication d’audience et analyse de contenu
-- **[!DNL Adobe Experience Platform](AEP)** — Lac de données, jeux de données, schémas XDM, données de profil et d’événement qui alimentent les connexions CJA
+- **[!DNL Customer Journey Analytics] (CJA)** — Connexions, vues de données, analyse de l’espace de travail, analyse guidée, mesures calculées, tableaux de bord, publication d’audience et analyse de contenu
+- **[!DNL Adobe Experience Platform] (AEP)** — Lac de données, jeux de données, schémas XDM, données de profil et d’événement qui alimentent les connexions CJA
 
 ## Documentation connexe
 
