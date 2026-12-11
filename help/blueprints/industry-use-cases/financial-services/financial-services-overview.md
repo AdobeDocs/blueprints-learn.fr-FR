@@ -69,7 +69,7 @@ Les efforts proactifs de prévention de la perte de clientèle permettent de ré
 
 ### Mise en œuvre
 
-Utilisez le Parcours cross-canal [ avec modèle Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour déclencher des parcours de rétention lorsque les scores de risque de résiliation dépassent les seuils définis, avec une prise de décision intégrée pour sélectionner l’offre de rétention la plus attrayante. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion entre les canaux pour éviter les offres de rétention en double et lorsque la sélection de l’offre nécessite des seuils de score de risque et des contraintes commerciales - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour sélectionner l’offre de rétention optimale par client.
+Utilisez le Parcours cross-canal [&#x200B; avec modèle Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour déclencher des parcours de rétention lorsque les scores de risque de résiliation dépassent les seuils définis, avec une prise de décision intégrée pour sélectionner l’offre de rétention la plus attrayante. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion entre les canaux pour éviter les offres de rétention en double et lorsque la sélection de l’offre nécessite des seuils de score de risque et des contraintes commerciales - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour sélectionner l’offre de rétention optimale par client.
 
 ### Considérations techniques
 
