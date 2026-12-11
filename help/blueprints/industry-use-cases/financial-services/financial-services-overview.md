@@ -29,7 +29,7 @@ Les entreprises qui mettent en œuvre des méthodes d’entretien de prospect à
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré en plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour créer des séquences de maturation automatisées qui s’adaptent en fonction de l’engagement des prospects et des signaux de préparation. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel de plusieurs messages sur plusieurs jours avec un embranchement conditionnel basé sur les mesures d’engagement. Un message déclenché unique ne peut pas s’adapter à la logique d’entretien adaptative ou à la logique de dépendance entre les étapes de qualification.
+Utilisez le modèle de [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour créer des séquences de maturation automatisées qui s’adaptent en fonction des signaux d’engagement et de préparation des prospects. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel de plusieurs messages sur plusieurs jours avec un embranchement conditionnel basé sur les mesures d’engagement. Un message déclenché unique ne peut pas s’adapter à la logique d’entretien adaptative ou à la logique de dépendance entre les étapes de qualification.
 
 ### Considérations techniques
 
@@ -49,7 +49,7 @@ Les recommandations de produits personnalisées augmentent les taux d’adoption
 
 ### Mise en œuvre
 
-Utilisez le modèle [&#128279;](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md) pour évaluer en temps réel chaque client par rapport aux offres de produits éligibles, en classant les recommandations par pertinence et priorité commerciale. Il s’agit du bon modèle lorsque la sélection des offres doit tenir compte des règles d’adéquation financière et des contraintes d’éligibilité réglementaires, contraintes qui nécessitent une logique de prise de décision régie plutôt qu’un classement par affinités comportementales uniquement.
+Utilisez le modèle [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md) pour évaluer en temps réel chaque client par rapport aux offres de produits éligibles, en classant les recommandations par pertinence et priorité commerciale. Il s’agit du bon modèle lorsque la sélection des offres doit tenir compte des règles d’adéquation financière et des contraintes d’éligibilité réglementaires, contraintes qui nécessitent une logique de prise de décision régie plutôt qu’un classement par affinités comportementales uniquement.
 
 ### Considérations techniques
 
@@ -69,11 +69,11 @@ Les efforts proactifs de prévention de la perte de clientèle permettent de ré
 
 ### Mise en œuvre
 
-Utilisez le modèle [Cross-Channel Parcours with Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour déclencher des parcours de rétention lorsque les scores de risque de résiliation dépassent les seuils définis, avec une prise de décision intégrée pour sélectionner l’offre de rétention la plus attrayante. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion entre les canaux pour éviter les offres de rétention en double et lorsque la sélection de l’offre nécessite des seuils de score de risque et des contraintes commerciales - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour sélectionner l’offre de rétention optimale par client.
+Utilisez le Parcours cross-canal [&#x200B; avec modèle Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour déclencher des parcours de rétention lorsque les scores de risque de résiliation dépassent les seuils définis, avec une prise de décision intégrée pour sélectionner l’offre de rétention la plus attrayante. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion entre les canaux pour éviter les offres de rétention en double et lorsque la sélection de l’offre nécessite des seuils de score de risque et des contraintes commerciales - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour sélectionner l’offre de rétention optimale par client.
 
 ### Considérations techniques
 
-- Intégrez les tendances d’activité des comptes, l’historique des interactions de services et la fréquence d’engagement dans [!DNL Customer AI] modèles de propension à l’attrition pour générer des scores de risque.
+- Intégrez les tendances d’activité des comptes, l’historique des interactions de services et la fréquence d’engagement dans les modèles de propension à l’attrition [!DNL Customer AI] pour générer des scores de risque.
 - Définissez des seuils de risque de résiliation spécifiques aux lignes de produits, les signaux de désengagement pour les comptes de contrôle étant différents de ceux des portefeuilles d’investissement.
 - Examinez les critères de ciblage et de suppression avec vos équipes juridiques et de confidentialité pour vous assurer de la conformité aux réglementations applicables en matière de prêt équitable et d’égalité de traitement avant d’activer les offres de conservation.
 - Développez une logique de suppression afin d’exclure les clients qui se désinscrivent en raison de fraudes ou de mesures de conformité, où la sensibilisation à la rétention serait inappropriée.
@@ -89,11 +89,11 @@ Les tableaux de bord personnalisés augmentent les taux d’engagement et améli
 
 ### Mise en œuvre
 
-Utilisez le modèle [Known-Visitor Web/App Personalization](/help/blueprints/use-case-patterns/personalization/known-visitor-web-app-personalization.md) pour diffuser des blocs de contenu personnalisés en temps réel, des spots sur les produits et des informations financières dans des expériences digitales authentifiées. Il s’agit du modèle approprié lorsque la personnalisation est pilotée par les attributs de profil et l’activité de compte plutôt que par un modèle d’affinité comportementale, et lorsque la latence inférieure à la seconde est essentielle à l’expérience utilisateur.
+Utilisez le modèle [Web/App Personalization](/help/blueprints/use-case-patterns/personalization/known-visitor-web-app-personalization.md) de visiteurs connus pour diffuser des blocs de contenu personnalisés en temps réel, des spots sur les produits et des informations financières dans des expériences digitales authentifiées. Il s’agit du modèle approprié lorsque la personnalisation est pilotée par les attributs de profil et l’activité de compte plutôt que par un modèle d’affinité comportementale, et lorsque la latence inférieure à la seconde est essentielle à l’expérience utilisateur.
 
 ### Considérations techniques
 
-- Tirez parti des [!DNL Edge Network] pour les décisions de personnalisation de moins d’une seconde dans les sessions bancaires authentifiées où la latence affecte directement l’expérience utilisateur.
+- Tirez parti de [!DNL Edge Network] pour les décisions de personnalisation de moins d’une seconde dans les sessions bancaires authentifiées où la latence affecte directement l’expérience utilisateur.
 - Agrégez les données de transaction en attributs de profil précalculés, tels que les catégories de dépenses et les tendances d’épargne, afin d’éviter le calcul en temps réel de jeux de données volumineux.
 - Respectez les normes d’accessibilité et assurez-vous que le contenu personnalisé répond aux mêmes exigences réglementaires de divulgation que le contenu statique.
 - Coordonnez la logique de personnalisation entre les canaux web et mobiles afin que les clients bénéficient d’une expérience cohérente, quel que soit l’appareil.
@@ -109,7 +109,7 @@ Les offres déclenchées par l’étape de vie atteignent des taux d’adoption 
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours cross-canal avec prise de décision[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour détecter les indicateurs d’étape de vie et orchestrer des parcours multi-touch avec une sélection d’offres incorporée adaptée à chaque jalon. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion sur plusieurs canaux au cours de moments financiers critiques et lorsque la sélection des offres nécessite des contrôles d’adéquation et des règles métier. En effet, l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision nécessaire pour assurer la conformité et la pertinence.
+Utilisez le Parcours cross-canal [avec modèle de prise de décision](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour détecter les indicateurs d’étape de vie et orchestrer des parcours multi-touch avec sélection d’offres incorporées adaptée à chaque jalon. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion sur plusieurs canaux au cours de moments financiers critiques et lorsque la sélection des offres nécessite des contrôles d’adéquation et des règles métier. En effet, l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision nécessaire pour assurer la conformité et la pertinence.
 
 ### Considérations techniques
 
@@ -129,7 +129,7 @@ Les alertes basées sur les transactions stimulent un engagement fort, améliora
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour répondre aux événements de transaction en temps réel avec des alertes et des recommandations pertinentes du point de vue contextuel. Il s’agit du modèle approprié lorsque le déclencheur est un événement système plutôt qu’un comportement client et lorsque la communication requise est immédiate et réactive plutôt qu’une séquence d’évolution soutenue : la latence des alertes a un impact direct sur l’efficacité de la sécurité.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour répondre aux événements de transaction en temps réel avec des alertes et des recommandations contextuelles pertinentes. Il s’agit du modèle approprié lorsque le déclencheur est un événement système plutôt qu’un comportement client et lorsque la communication requise est immédiate et réactive plutôt qu’une séquence d’évolution soutenue : la latence des alertes a un impact direct sur l’efficacité de la sécurité.
 
 ### Considérations techniques
 
@@ -169,7 +169,7 @@ Les recommandations d’investissement personnalisées favorisent l’adoption d
 
 ### Mise en œuvre
 
-Utilisez le modèle [Recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md) pour analyser le comportement et les préférences en matière d’investissement, puis obtenez des recommandations de portefeuille pertinentes par le biais de canaux numériques et d’outils de conseil. Il s’agit du bon modèle lorsque l’ensemble d’éléments (univers d’investissement) est volumineux et que la sélection est motivée par une affinité comportementale et une alignement des risques, plutôt que par un ensemble limité d’offres régies par des règles d’éligibilité strictes ou une prise de décision fondée uniquement sur un contrôle de l’adéquation.
+Utilisez le modèle de [recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md) pour analyser le comportement et les préférences d’investissement, puis faites apparaître les recommandations de portefeuille pertinentes par le biais des canaux numériques et des outils de conseil. Il s’agit du bon modèle lorsque l’ensemble d’éléments (univers d’investissement) est volumineux et que la sélection est motivée par une affinité comportementale et une alignement des risques, plutôt que par un ensemble limité d’offres régies par des règles d’éligibilité strictes ou une prise de décision fondée uniquement sur un contrôle de l’adéquation.
 
 ### Considérations techniques
 
@@ -209,7 +209,7 @@ L’engagement de fidélité personnalisé augmente la participation au programm
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours cross-canal avec prise de décision[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour orchestrer des communications de fidélité sur plusieurs canaux, avec une prise de décision intégrée pour sélectionner la récompense ou l’offre la plus pertinente pour chaque membre. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion sur plusieurs canaux pour éviter la fatigue des messages et les offres en conflit, et lorsque la sélection d’offres nécessite des règles basées sur le niveau et des contraintes de membre - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour respecter les règles de fidélité et le traitement différencié des membres.
+Utilisez le Parcours cross-canal [avec modèle de prise de décision](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour orchestrer des communications de fidélité sur plusieurs canaux, avec une prise de décision intégrée pour sélectionner la récompense ou l’offre la plus pertinente pour chaque membre. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion sur plusieurs canaux pour éviter la fatigue des messages et les offres en conflit, et lorsque la sélection d’offres nécessite des règles basées sur le niveau et des contraintes de membre - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour respecter les règles de fidélité et le traitement différencié des membres.
 
 ### Considérations techniques
 
@@ -229,7 +229,7 @@ Les campagnes ciblées de pré-approbation des prêts hypothécaires augmentent 
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré en plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour guider les prospects hypothécaires à travers une séquence de maturation multi-touch, de la sensibilisation à la pré-approbation, en les adaptant en fonction des signaux d’engagement et de qualification. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel et multi-messages sur une chronologie étendue avec un embranchement conditionnel basé sur des signaux d’engagement et de qualification. Un message déclenché unique ne peut pas s’adapter à la logique d’entretien adaptative ou au transfert vers des processus d’application formels.
+Utilisez le modèle de [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour guider les prospects hypothécaires à travers une séquence de maturation multi-touch, de la sensibilisation à la pré-approbation, en les adaptant en fonction des signaux d’engagement et de qualification. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel et multi-messages sur une chronologie étendue avec un embranchement conditionnel basé sur des signaux d’engagement et de qualification. Un message déclenché unique ne peut pas s’adapter à la logique d’entretien adaptative ou au transfert vers des processus d’application formels.
 
 ### Considérations techniques
 
@@ -249,7 +249,7 @@ Le contenu de formation personnalisé augmente les taux d’engagement du conten
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours cross-canal avec prise de décision[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour diffuser une séquence organisée de contenu éducatif sur plusieurs canaux, à l’aide de la prise de décision pour faire correspondre les sujets à la situation financière et aux intérêts de chaque client. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion sur plusieurs canaux avec des parcours d’apprentissage progressif et lorsque la sélection de sujet nécessite des règles d’éligibilité basées sur le profil financier (l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision nécessaire pour faire correspondre le contenu à la situation financière du client ou pour empêcher les violations préalables).
+Utilisez le modèle de Parcours cross-canal [avec prise de décision](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour diffuser une séquence sélectionnée de contenu pédagogique sur plusieurs canaux, à l’aide de la prise de décision pour faire correspondre les sujets à la situation financière et aux intérêts de chaque client. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion sur plusieurs canaux avec des parcours d’apprentissage progressif et lorsque la sélection de sujet nécessite des règles d’éligibilité basées sur le profil financier (l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision nécessaire pour faire correspondre le contenu à la situation financière du client ou pour empêcher les violations préalables).
 
 ### Considérations techniques
 
@@ -269,7 +269,7 @@ La découverte conversationnelle guidée améliore les taux de démarrage des ap
 
 ### Mise en œuvre
 
-Utilisez le modèle [Expérience de conversation &#x200B;](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md). Cette approche déploie Product Advisor Agent par rapport à la bibliothèque de contenu de produit et à la base de connaissances approuvées, en utilisant AEP Agent Orchestrator et les données de profil client en temps réel pour guider les clients vers les produits appropriés par le biais d&#39;un dialogue à plusieurs tours fondé sur un contenu régi par la marque et révisé par la conformité. Il s’agit du modèle approprié lorsque l’objectif est une découverte conversationnelle interactive à plusieurs tours pour aider les clients à comprendre et à sélectionner eux-mêmes les produits financiers, ce qui se distingue des messages déclenchés par un événement, qui sont unidirectionnels et répondent à des événements de compte discrets, ainsi que des expériences web personnalisées, qui font apparaître le contenu du produit de manière passive sans impliquer les clients dans un dialogue de qualification. Cela nécessite une configuration d’AEP Agent Orchestrator et de la gouvernance de marque.
+Utilisez le modèle [Expérience de conversation Brand Concierge](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md). Cette approche déploie Product Advisor Agent par rapport à la bibliothèque de contenu de produit et à la base de connaissances approuvées, en utilisant AEP Agent Orchestrator et les données de profil client en temps réel pour guider les clients vers les produits appropriés par le biais d&#39;un dialogue à plusieurs tours fondé sur un contenu régi par la marque et révisé par la conformité. Il s’agit du modèle approprié lorsque l’objectif est une découverte conversationnelle interactive à plusieurs tours pour aider les clients à comprendre et à sélectionner eux-mêmes les produits financiers, ce qui se distingue des messages déclenchés par un événement, qui sont unidirectionnels et répondent à des événements de compte discrets, ainsi que des expériences web personnalisées, qui font apparaître le contenu du produit de manière passive sans impliquer les clients dans un dialogue de qualification. Cela nécessite une configuration d’AEP Agent Orchestrator et de la gouvernance de marque.
 
 ### Considérations techniques
 
@@ -289,7 +289,7 @@ Comprendre exactement où les demandeurs abandonnent les flux numériques et que
 
 ### Mise en œuvre
 
-Utilisez le modèle [Customer Analytics et génération d’Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Cette approche connecte les données comportementales numériques, les enregistrements CRM et les flux d’événements de produit à Customer Journey Analytics, où les visualisations des abandons identifient les étapes de dépôt et l’analyse des cohortes fait apparaître les différences de rétention entre les lignes de produits et les segments d’acquisition. Il s’agit du bon schéma lorsque l’objectif est de comprendre et de diagnostiquer (en analysant la répartition des parcours et ce qui entraîne l’attrition) plutôt que d’activer une audience de suppression ou de déclencher un message de rétention.
+Utilisez le modèle [Customer Analytics et génération Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Cette approche connecte les données comportementales numériques, les enregistrements CRM et les flux d’événements de produit à Customer Journey Analytics, où les visualisations des abandons identifient les étapes de dépôt et l’analyse des cohortes fait apparaître les différences de rétention entre les lignes de produits et les segments d’acquisition. Il s’agit du bon schéma lorsque l’objectif est de comprendre et de diagnostiquer (en analysant la répartition des parcours et ce qui entraîne l’attrition) plutôt que d’activer une audience de suppression ou de déclencher un message de rétention.
 
 ### Considérations techniques
 
@@ -308,7 +308,7 @@ Les organisations de services financiers qui utilisent la meilleure Offer Decisi
 
 ### Mise en œuvre
 
-Utilisez le modèle [&#128279;](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md) pour créer un moteur de décision centralisé qui évalue l’éligibilité des clients, applique des contraintes métier et utilise le classement par l’IA pour sélectionner l’offre optimale pour chaque interaction client sur les canaux web, app et sortants. Il s’agit du modèle approprié lorsque la sélection des offres est trop complexe pour la seule personnalisation basée sur des règles, ce qui nécessite une combinaison de logique d’éligibilité, de règles de priorité et de classement adaptatif pour effectuer la sélection optimale à partir d’un catalogue d’offres.
+Utilisez le modèle [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md) pour créer un moteur de décision centralisé qui évalue l’éligibilité des clients, applique des contraintes métier et utilise le classement par l’IA pour sélectionner l’offre optimale pour chaque interaction client sur les canaux web, app et sortants. Il s’agit du modèle approprié lorsque la sélection des offres est trop complexe pour la seule personnalisation basée sur des règles, ce qui nécessite une combinaison de logique d’éligibilité, de règles de priorité et de classement adaptatif pour effectuer la sélection optimale à partir d’un catalogue d’offres.
 
 ### Considérations techniques
 
@@ -328,7 +328,7 @@ Les organisations de services financiers disposant d’analytique des parcours c
 
 ### Mise en œuvre
 
-Utilisez le modèle [Customer Analytics et génération Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md) pour regrouper les flux d’événements de tous les canaux numériques et hors ligne dans un jeu de données d’analyse unifié, puis créer des visualisations d’espace de travail qui exposent les flux de parcours, le taux de déperdition funnel et les modèles d’attribution. Il s’agit du modèle approprié lorsque l’exigence principale est l’analyse d’insight et la visualisation plutôt que l’activation en temps réel. Les données sont utilisées pour prendre des décisions éclairées plutôt que pour déclencher des actions face aux clients.
+Utilisez le modèle de [génération de Customer Analytics et d’Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md) pour regrouper les flux d’événements de tous les canaux numériques et hors ligne dans un jeu de données d’analyse unifié, puis créer des visualisations d’espace de travail qui exposent les flux de parcours, le taux de déperdition funnel et les modèles d’attribution. Il s’agit du modèle approprié lorsque l’exigence principale est l’analyse d’insight et la visualisation plutôt que l’activation en temps réel. Les données sont utilisées pour prendre des décisions éclairées plutôt que pour déclencher des actions face aux clients.
 
 ### Considérations techniques
 
