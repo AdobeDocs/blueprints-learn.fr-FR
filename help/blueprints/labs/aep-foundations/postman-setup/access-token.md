@@ -29,7 +29,7 @@ curl -X POST 'https://ims-na1.adobelogin.com/ims/token/v3?client_id={CLIENT_ID}'
 
 >[!NOTE]
 >
->Apprenez-en davantage sur le processus e2e pour créer le projet de développement à l’aide des informations d’identification de serveur à serveur OAuth [ici](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation/#generate-access-tokens). Pour le bootcamp, cette étape est délibérément simplifiée.
+>Pour en savoir plus sur le processus e2e de création du projet de développement à l’aide des informations d’identification de serveur à serveur OAuth [cliquez ici](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation/#generate-access-tokens). Pour le bootcamp, cette étape est délibérément simplifiée.
 
 
 
@@ -37,23 +37,23 @@ curl -X POST 'https://ims-na1.adobelogin.com/ims/token/v3?client_id={CLIENT_ID}'
 
 Chaque requête envoyée à un service Adobe doit inclure le jeton d’accès dans l’en-tête d’autorisation avec le secret client généré lors de la création du projet de développement. En outre, Experience Platform et ses applications associées nécessitent deux autres paramètres d’en-tête pour chaque requête.
 
-- `x-gw-ims-org-id` - ce paramètre spécifie le `IMS Org` auquel appartient la demande et garantit que le traitement des demandes est résolu sur l’environnement SaaS approprié
+- `x-gw-ims-org-id` - ce paramètre spécifie le `IMS Org` auquel la requête appartient et garantit que le traitement des requêtes est résolu sur l’environnement SaaS approprié
 - `x-sandbox-name` - ce paramètre spécifie le sandbox dans lequel traiter la demande dans Experience Platform
 
 Maintenant que vous comprenez un peu comment Adobe sécurise ses API et ce qui est nécessaire pour les utiliser, utilisez-les maintenant.
 
 >[!CAUTION]
 >
->Ne pas spécifier le paramètre `x-sandbox-name` n’entraîne pas l’échec de la requête. Au lieu de cela, elle définit par défaut la requête à traiter dans le sandbox `default` automatiquement configuré avec n’importe quel environnement Experience Platform
+>Ne pas spécifier le paramètre `x-sandbox-name` n’entraîne pas l’échec de la requête. Au lieu de cela, elle définit par défaut la demande à traiter dans le sandbox `default` qui est automatiquement configuré avec n’importe quel environnement Experience Platform
 
 >[!NOTE]
 >
->Ce bootcamp comprend un projet de développeur et un fichier d’environnement Postman avec toutes les valeurs nécessaires pour demander une `access_token`. Ce fichier d’environnement est ce que vous avez chargé lors des étapes précédentes du Lab
+>Ce bootcamp comprend un projet de développeur et un fichier d’environnement Postman avec toutes les valeurs nécessaires pour demander un `access_token`. Ce fichier d’environnement est ce que vous avez chargé lors des étapes précédentes du Lab
 
 ## S’authentifier avec Postman
 
 1. Lancez Postman, accédez au répertoire intitulé `IMS Authenticate` et ouvrez la requête en cliquant dessus
-1. Un menu déroulant d’environnement s’affiche ensuite dans le coin supérieur droit de Postman. Sélectionnez l’environnement de `AEP Bootcamp` dans la liste déroulante.
+1. Un menu déroulant d’environnement s’affiche ensuite dans le coin supérieur droit de Postman. Select de l’environnement `AEP Bootcamp` dans la liste déroulante
 1. Exécutez maintenant l’appel en cliquant sur le bouton « Envoyer »
 
 ![Requête Postman après l’envoi de l’appel d’authentification IMS pour générer un jeton d’accès](assets/access-token-execute-ims-authenticate-request.png)
@@ -76,7 +76,7 @@ Réponse réussie
 
 `token_type` - est toujours de type porteur
 
-`access_token` : prouve l’autorisation et est obligatoire dans l’en-tête d’autorisation de tous les appels API.
+`access_token` - prouve l’autorisation et est obligatoire dans l’en-tête d’autorisation de tous les appels API
 
 `expires_in` - millisecondes avant l’expiration du jeton d’accès (période d’expiration de 24 heures aujourd’hui)
 
@@ -112,10 +112,10 @@ some uber long varchar set is here
 
 Cette erreur se produit lorsque vous oubliez de définir votre environnement Postman à partir de la liste déroulante
 
-![IMS_ORG introuvable dans l’erreur d’environnement actif lorsqu’aucun environnement Postman n’est sélectionné](assets/access-token-forgot-to-select-postman-environment.png)
+![Erreur IMS_ORG introuvable dans l’environnement actif lorsqu’aucun environnement Postman n’est sélectionné](assets/access-token-forgot-to-select-postman-environment.png)
 
 >[!NOTE]
 >
 >N’oubliez pas de définir votre environnement Postman lors de l’exécution des appels API
 >
->![Sélection de l’environnement du Bootcamp AEP dans le menu déroulant Environnement Postman &#x200B;](assets/access-token-set-postman-environment.png)
+>![Sélection de l’environnement du Bootcamp AEP dans la liste déroulante Environnement Postman](assets/access-token-set-postman-environment.png)

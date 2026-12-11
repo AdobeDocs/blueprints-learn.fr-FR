@@ -29,7 +29,7 @@ Les entreprises qui mettent en œuvre des campagnes de renouvellement de politiq
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré à plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Cette approche crée une séquence de renouvellement temporelle qui progresse à partir de l’avis initial par le biais de rappels progressifs et, si nécessaire, d’un message d’urgence final, en adaptant le rythme et l’offre selon que le titulaire de la police a consulté ou non des contacts précédents. Il s’agit du modèle approprié lorsque le minutage est déterminé par une date de contrat plutôt que par un événement client discret et que l’intention commerciale nécessite un flux séquentiel de plusieurs messages sur 30 jours ou plus avec un embranchement conditionnel basé sur l’engagement ; la messagerie déclenchée par un événement gère les réponses réactives aux événements discrets, mais ne peut pas s’adapter à la logique de planification basée sur le calendrier ou aux dépendances de réaffectation requises pour une campagne de renouvellement.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Cette approche crée une séquence de renouvellement temporelle qui progresse à partir de l’avis initial par le biais de rappels progressifs et, si nécessaire, d’un message d’urgence final, en adaptant le rythme et l’offre selon que le titulaire de la police a consulté ou non des contacts précédents. Il s’agit du modèle approprié lorsque le minutage est déterminé par une date de contrat plutôt que par un événement client discret et que l’intention commerciale nécessite un flux séquentiel de plusieurs messages sur 30 jours ou plus avec un embranchement conditionnel basé sur l’engagement ; la messagerie déclenchée par un événement gère les réponses réactives aux événements discrets, mais ne peut pas s’adapter à la logique de planification basée sur le calendrier ou aux dépendances de réaffectation requises pour une campagne de renouvellement.
 
 ### Considérations techniques
 
@@ -49,7 +49,7 @@ Les recommandations personnalisées de ventes croisées entraînent une amélior
 
 ### Mise en œuvre
 
-Utilisez le modèle [&#128279;](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md). La prise de décision en temps réel évalue la couverture existante, l’étape de vie et les signaux comportementaux de chaque client afin de sélectionner la recommandation de produit la plus pertinente dans le catalogue disponible. C&#39;est le bon modèle lorsque la sélection d&#39;un produit doit tenir compte des règles d&#39;éligibilité, des directives de souscription et des exigences d&#39;adéquation réglementaires - des contraintes qui nécessitent une logique de prise de décision régie plutôt qu&#39;un classement par affinité comportementale seul.
+Utilisez le modèle [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md). La prise de décision en temps réel évalue la couverture existante, l’étape de vie et les signaux comportementaux de chaque client afin de sélectionner la recommandation de produit la plus pertinente dans le catalogue disponible. C&#39;est le bon modèle lorsque la sélection d&#39;un produit doit tenir compte des règles d&#39;éligibilité, des directives de souscription et des exigences d&#39;adéquation réglementaires - des contraintes qui nécessitent une logique de prise de décision régie plutôt qu&#39;un classement par affinité comportementale seul.
 
 ### Considérations techniques
 
@@ -69,7 +69,7 @@ Les communications personnalisées des réclamations permettent d&#39;obtenir de
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré à plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Le processus de réclamation est une expérience en plusieurs étapes comportant des phases distinctes — dépôt, enquête, rajustement et règlement — qui nécessitent chacune des communications adaptées et un calendrier adaptatif. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel de plusieurs messages sur plusieurs jours avec un embranchement conditionnel basé sur les événements de statut de revendication. Un message déclenché unique ne peut pas s’adapter à la logique de dépendance entre les phases de revendications séquentielles.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Le processus de réclamation est une expérience en plusieurs étapes comportant des phases distinctes — dépôt, enquête, rajustement et règlement — qui nécessitent chacune des communications adaptées et un calendrier adaptatif. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel de plusieurs messages sur plusieurs jours avec un embranchement conditionnel basé sur les événements de statut de revendication. Un message déclenché unique ne peut pas s’adapter à la logique de dépendance entre les phases de revendications séquentielles.
 
 ### Considérations techniques
 
@@ -89,7 +89,7 @@ La sensibilisation personnalisée à la prévention des risques améliore l’en
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré à plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). L’éducation à la prévention des risques est plus efficace sous la forme d’un parcours multipoint soutenu qui fournit des conseils pertinents au fil du temps et s’adapte en fonction de l’engagement des clients et des facteurs de risque saisonniers. Il s’agit du modèle approprié lorsque le parcours doit diffuser du contenu sur de longues périodes avec des ajustements de durée saisonniers et un embranchement basé sur l’engagement : les messages déclenchés par un événement ne peuvent pas gérer la planification prédictive ou la cadence à plusieurs étapes nécessaire à une formation continue.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). L’éducation à la prévention des risques est plus efficace sous la forme d’un parcours multipoint soutenu qui fournit des conseils pertinents au fil du temps et s’adapte en fonction de l’engagement des clients et des facteurs de risque saisonniers. Il s’agit du modèle approprié lorsque le parcours doit diffuser du contenu sur de longues périodes avec des ajustements de durée saisonniers et un embranchement basé sur l’engagement : les messages déclenchés par un événement ne peuvent pas gérer la planification prédictive ou la cadence à plusieurs étapes nécessaire à une formation continue.
 
 ### Considérations techniques
 
@@ -109,7 +109,7 @@ Les notifications personnalisées de changement de politique améliorent les tau
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les événements de changement de politique du système d’administration servent de déclencheurs naturels pour des notifications immédiates et pertinentes via le canal préféré de chaque client ou cliente. Il s’agit du modèle approprié lorsque le déclencheur est un événement système (changement de politique) plutôt que le comportement du client et que la communication requise est immédiate et réactive plutôt qu’une séquence d’entretien soutenue.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les événements de changement de politique du système d’administration servent de déclencheurs naturels pour des notifications immédiates et pertinentes via le canal préféré de chaque client ou cliente. Il s’agit du modèle approprié lorsque le déclencheur est un événement système (changement de politique) plutôt que le comportement du client et que la communication requise est immédiate et réactive plutôt qu’une séquence d’entretien soutenue.
 
 ### Considérations techniques
 
@@ -129,7 +129,7 @@ Les campagnes de récupération des abandons de devis améliorent les taux d’a
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). L&#39;abandon de devis est un événement comportemental qui déclenche un suivi opportun pendant que l&#39;intérêt et l&#39;intention du prospect sont encore frais. Il s’agit du modèle approprié lorsqu’un comportement client discret (abandon) est le déclencheur et que la réponse requise est un réengagement sensible au temps, plutôt qu’une séquence de maturation à plusieurs étapes ou une prise de décision d’offre complexe.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). L&#39;abandon de devis est un événement comportemental qui déclenche un suivi opportun pendant que l&#39;intérêt et l&#39;intention du prospect sont encore frais. Il s’agit du modèle approprié lorsqu’un comportement client discret (abandon) est le déclencheur et que la réponse requise est un réengagement sensible au temps, plutôt qu’une séquence de maturation à plusieurs étapes ou une prise de décision d’offre complexe.
 
 ### Considérations techniques
 
@@ -149,7 +149,7 @@ Les communications personnalisées sur les remises et les économies améliorent
 
 ### Mise en œuvre
 
-Utilisez le modèle [&#128279;](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md). Real-Time Decisioning évalue l’éligibilité de chaque client aux remises disponibles et sélectionne l’opportunité d’épargne la plus performante à présenter au bon moment. C&#39;est le bon modèle lorsque la sélection des remises doit tenir compte des limites de cumul, des restrictions réglementaires et des calculs actuariels précis — des contraintes qui nécessitent une logique de prise de décision régie plutôt que de simples contrôles d&#39;éligibilité.
+Utilisez le modèle [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md). Real-Time Decisioning évalue l’éligibilité de chaque client aux remises disponibles et sélectionne l’opportunité d’épargne la plus performante à présenter au bon moment. C&#39;est le bon modèle lorsque la sélection des remises doit tenir compte des limites de cumul, des restrictions réglementaires et des calculs actuariels précis — des contraintes qui nécessitent une logique de prise de décision régie plutôt que de simples contrôles d&#39;éligibilité.
 
 ### Considérations techniques
 
@@ -189,7 +189,7 @@ Les communications proactives en réponse aux catastrophes permettent d’améli
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les déclarations d’événements catastrophiques servent de déclencheurs hautement prioritaires pour une communication immédiate et personnalisée avec tous les assurés de la zone géographique touchée. Il s’agit du schéma approprié lorsqu’un événement externe hautement prioritaire est le déclencheur et que la réponse requise est une portée géographique immédiate et étendue, avec des informations urgentes, plutôt que des modèles de comportement individuels des clients ou un séquencement complexe.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les déclarations d’événements catastrophiques servent de déclencheurs hautement prioritaires pour une communication immédiate et personnalisée avec tous les assurés de la zone géographique touchée. Il s’agit du schéma approprié lorsqu’un événement externe hautement prioritaire est le déclencheur et que la réponse requise est une portée géographique immédiate et étendue, avec des informations urgentes, plutôt que des modèles de comportement individuels des clients ou un séquencement complexe.
 
 ### Considérations techniques
 
@@ -209,7 +209,7 @@ La personnalisation de l’expérience du portail des assurés entraîne des am�
 
 ### Mise en œuvre
 
-Utilisez le modèle [recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Des signaux comportementaux provenant de sessions de portail authentifiées (utilisation du calculateur de couverture, vues de documents de politique, contrôles de statut des demandes et engagement par rubrique de FAQ) entraînent un modèle de recommandation qui fait apparaître de manière dynamique le contenu et les outils les plus pertinents pour le contexte actuel de chaque titulaire de police. Il s’agit du modèle approprié lorsque la personnalisation est pilotée par des signaux comportementaux implicites au sein d’une session authentifiée et que l’objectif est le classement de pertinence d’un contenu ou d’un catalogue de ressources, plutôt qu’Offer Decisioning, qui nécessite une éligibilité régie et une approbation actuarielle avant de présenter une offre de produit, ou Cross-canal avec prise de décision, qui est plus approprié lors de la coordination d’une offre de produit sur plusieurs canaux.
+Utilisez le modèle de [recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Des signaux comportementaux provenant de sessions de portail authentifiées (utilisation du calculateur de couverture, vues de documents de politique, contrôles de statut des demandes et engagement par rubrique de FAQ) entraînent un modèle de recommandation qui fait apparaître de manière dynamique le contenu et les outils les plus pertinents pour le contexte actuel de chaque titulaire de police. Il s’agit du modèle approprié lorsque la personnalisation est pilotée par des signaux comportementaux implicites au sein d’une session authentifiée et que l’objectif est le classement de pertinence d’un contenu ou d’un catalogue de ressources, plutôt qu’Offer Decisioning, qui nécessite une éligibilité régie et une approbation actuarielle avant de présenter une offre de produit, ou Cross-canal avec prise de décision, qui est plus approprié lors de la coordination d’une offre de produit sur plusieurs canaux.
 
 ### Considérations techniques
 

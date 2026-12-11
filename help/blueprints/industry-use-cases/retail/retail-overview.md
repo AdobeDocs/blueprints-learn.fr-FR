@@ -29,7 +29,7 @@ Les détaillants bénéficient de taux de clic publicitaire et de taux de conver
 
 ### Mise en œuvre
 
-Utilisez le modèle [recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Cette approche utilise des modèles de recommandation pilotés par l’IA qui apprennent en permanence des interactions des clients pour faire apparaître les produits les plus pertinents pour chaque individu. Il s’agit du modèle approprié lorsque le jeu d’articles est volumineux et qu’il change en permanence, et que la sélection est déterminée par une affinité comportementale, plutôt que par un ensemble limité d’offres régies par des règles d’éligibilité.
+Utilisez le modèle de [recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Cette approche utilise des modèles de recommandation pilotés par l’IA qui apprennent en permanence des interactions des clients pour faire apparaître les produits les plus pertinents pour chaque individu. Il s’agit du modèle approprié lorsque le jeu d’articles est volumineux et qu’il change en permanence, et que la sélection est déterminée par une affinité comportementale, plutôt que par un ensemble limité d’offres régies par des règles d’éligibilité.
 
 ### Considérations techniques
 
@@ -49,7 +49,7 @@ Les campagnes d’urgence à faible stock améliorent la conversion des produits
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Cette approche répond aux événements de seuil d’inventaire, activant automatiquement la messagerie d’urgence lorsque les niveaux de stock tombent en dessous des limites définies. Il s’agit du modèle approprié lorsque le déclencheur est un événement système plutôt qu’un comportement du client et que la communication requise est immédiate et réactive plutôt qu’une séquence d’entretien soutenue.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Cette approche répond aux événements de seuil d’inventaire, activant automatiquement la messagerie d’urgence lorsque les niveaux de stock tombent en dessous des limites définies. Il s’agit du modèle approprié lorsque le déclencheur est un événement système plutôt qu’un comportement du client et que la communication requise est immédiate et réactive plutôt qu’une séquence d’entretien soutenue.
 
 ### Considérations techniques
 
@@ -68,14 +68,14 @@ Des stratégies de vente croisée et de montée en gamme bien exécutées augmen
 
 ### Mise en œuvre
 
-Utilisez le modèle [&#128279;](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md). Cette approche utilise une logique de décision centralisée pour évaluer toutes les offres disponibles et sélectionner la meilleure option de vente croisée ou de vente incitative pour chaque client et contexte. Il s’agit du modèle approprié lorsque la sélection des offres doit tenir compte de la marge, de la disponibilité des stocks et des règles de relation avec les produits, des contraintes commerciales qui nécessitent une logique de prise de décision régie plutôt qu’un classement par affinité comportementale seul.
+Utilisez le modèle [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md). Cette approche utilise une logique de décision centralisée pour évaluer toutes les offres disponibles et sélectionner la meilleure option de vente croisée ou de vente incitative pour chaque client et contexte. Il s’agit du modèle approprié lorsque la sélection des offres doit tenir compte de la marge, de la disponibilité des stocks et des règles de relation avec les produits, des contraintes commerciales qui nécessitent une logique de prise de décision régie plutôt qu’un classement par affinité comportementale seul.
 
 ### Considérations techniques
 
 - Les données relatives aux relations de produit, y compris les associations et les chemins de mise à niveau « fréquemment achetés ensemble », doivent être conservées et régulièrement actualisées pour refléter les schémas d’achat actuels.
 - La logique de classement des offres doit tenir compte de la marge, de la pertinence et des niveaux de stock afin que les options les plus rentables et disponibles apparaissent en premier.
 - Les recommandations de ventes croisées lors du passage en caisse doivent être chargées rapidement et ne pas perturber le flux d’achat ; les suggestions lentes ou intrusives peuvent en fait réduire la conversion.
-- [!DNL Journey Optimizer] règles de décision doivent inclure des offres de secours afin que chaque client éligible reçoive une recommandation, même si l’option la mieux classée n’est pas disponible.
+- Les règles de décision [!DNL Journey Optimizer] doivent inclure des offres de secours afin que chaque client éligible reçoive une recommandation, même si l&#39;option la mieux classée n&#39;est pas disponible.
 
 ## Alertes de chute de prix
 
@@ -87,14 +87,14 @@ Les alertes de chute de prix génèrent une amélioration des taux de conversion
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Cette approche répond aux événements de changement de prix des produits, en les comparant aux signaux d’intérêt du client pour fournir des notifications opportunes. Il s’agit du modèle approprié lorsque le déclencheur est un événement du système de catalogue et que la fenêtre de diffusion est sensible au temps. Un parcours prolongé serait trop lent et aucun suivi en plusieurs étapes n’est nécessaire au-delà de la notification initiale.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Cette approche répond aux événements de changement de prix des produits, en les comparant aux signaux d’intérêt du client pour fournir des notifications opportunes. Il s’agit du modèle approprié lorsque le déclencheur est un événement du système de catalogue et que la fenêtre de diffusion est sensible au temps. Un parcours prolongé serait trop lent et aucun suivi en plusieurs étapes n’est nécessaire au-delà de la notification initiale.
 
 ### Considérations techniques
 
 - La détection des variations de prix nécessite de comparer les prix actuels aux valeurs précédentes dans le flux du catalogue de produits et de déclencher uniquement des alertes pour des réductions significatives plutôt que des fluctuations mineures.
 - Les signaux d’intérêt du client (ajouts à des listes de souhaits, consultations de pages de produits, temps passé sur les pages de produits) doivent être stockés et associés efficacement à des milliers de changements de prix quotidiens potentiels.
 - Les notifications doivent inclure le prix d’origine, le nouveau prix et le montant des économies pour communiquer clairement la valeur ; les messages vagues « prix réduit » ne suffisent pas pour générer des annonces d’économies spécifiques.
-- Les segments [!DNL Real-Time Customer Data Platform] pour les acheteurs sensibles au prix peuvent être utilisés pour prioriser la diffusion des alertes et adapter le ton des messages.
+- [!DNL Real-Time Customer Data Platform] segments pour les acheteurs sensibles au prix peuvent être utilisés pour prioriser la diffusion des alertes et adapter le ton des messages.
 
 ## Rappels de réapprovisionnement
 
@@ -106,7 +106,7 @@ Les programmes de rappel de réapprovisionnement augmentent les taux d’achat r
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré à plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Ce parcours planifié récurrent utilise les prédictions de fréquence d’achat pour envoyer des rappels à l’heure optimale avant qu’un client ait besoin d’un renouvellement. Il s’agit du modèle approprié en l’absence d’événement déclencheur discret et le timing doit être calculé à partir de modèles de fréquence d’achat qui se recalibrent dynamiquement ; les messages déclenchés par un événement ne peuvent pas gérer la planification prédictive ni les ajustements de timing lorsque les clients réorganisent leurs commandes de manière anticipée ou tardive.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Ce parcours planifié récurrent utilise les prédictions de fréquence d’achat pour envoyer des rappels à l’heure optimale avant qu’un client ait besoin d’un renouvellement. Il s’agit du modèle approprié en l’absence d’événement déclencheur discret et le timing doit être calculé à partir de modèles de fréquence d’achat qui se recalibrent dynamiquement ; les messages déclenchés par un événement ne peuvent pas gérer la planification prédictive ni les ajustements de timing lorsque les clients réorganisent leurs commandes de manière anticipée ou tardive.
 
 ### Considérations techniques
 
@@ -125,14 +125,14 @@ Les pages de catégories personnalisées améliorent l’engagement des pages de
 
 ### Mise en œuvre
 
-Utilisez le modèle [recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Cette approche utilise des stratégies de sélection et des modèles de classement pour réorganiser les produits sur les pages de catégorie en fonction du profil et du comportement en temps réel de chaque visiteur. Il s’agit du modèle approprié lorsque la tâche classe un jeu de produits ouvert et volumineux à l’aide de signaux d’affinité comportementale ; la fonction Offer Decisioning n’est pas appropriée ici, car il n’existe aucune règle d’éligibilité ou contrainte métier limitant les produits qui apparaissent.
+Utilisez le modèle de [recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Cette approche utilise des stratégies de sélection et des modèles de classement pour réorganiser les produits sur les pages de catégorie en fonction du profil et du comportement en temps réel de chaque visiteur. Il s’agit du modèle approprié lorsque la tâche classe un jeu de produits ouvert et volumineux à l’aide de signaux d’affinité comportementale ; la fonction Offer Decisioning n’est pas appropriée ici, car il n’existe aucune règle d’éligibilité ou contrainte métier limitant les produits qui apparaissent.
 
 ### Considérations techniques
 
 - Le classement des produits doit s’exécuter suffisamment rapidement pour éviter les retards de chargement de page ; une personnalisation côté serveur ou une prise de décision basée sur les serveurs Edge est souvent nécessaire pour les pages de catégorie contenant des centaines de produits.
 - La logique de personnalisation doit associer les préférences individuelles aux règles de marchandisage, afin de garantir que les produits mis en avant, les nouveaux arrivants et les articles saisonniers bénéficient toujours d’une visibilité appropriée.
 - Une infrastructure de tests A/B doit être en place pour mesurer en permanence l’impact sur le chiffre d’affaires des règles de tri personnalisé par rapport aux règles de marchandisage par défaut.
-- [!DNL Experience Platform] implémentation de Web SDK doit capturer les interactions de pages de catégories (profondeur de défilement, clics sur les produits, utilisation des filtres) afin d’affiner en permanence les modèles de classement.
+- L&#39;implémentation de Web SDK [!DNL Experience Platform] doit capturer les interactions de pages de catégories (profondeur de défilement, clics sur les produits, utilisation des filtres) pour affiner en permanence les modèles de classement.
 
 ## Campagnes De Suivi Après Achat
 
@@ -144,7 +144,7 @@ Des campagnes post-achat efficaces augmentent les taux de soumission de révisio
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré à plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Ce flux post-achat en plusieurs étapes utilise une logique d’embranchement pour adapter les messages de suivi en fonction du type de produit, du segment client et de l’engagement avec les e-mails précédents de la série. Il s’agit du modèle approprié, car le suivi s’étend sur plusieurs jours, dépend des événements de statut d’exécution et des branches en fonction de la catégorie de produits et des événements de retour. Un seul message déclenché ne peut pas prendre en charge la logique conditionnelle requise sur l’ensemble du calendrier post-achat.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Ce flux post-achat en plusieurs étapes utilise une logique d’embranchement pour adapter les messages de suivi en fonction du type de produit, du segment client et de l’engagement avec les e-mails précédents de la série. Il s’agit du modèle approprié, car le suivi s’étend sur plusieurs jours, dépend des événements de statut d’exécution et des branches en fonction de la catégorie de produits et des événements de retour. Un seul message déclenché ne peut pas prendre en charge la logique conditionnelle requise sur l’ensemble du calendrier post-achat.
 
 ### Considérations techniques
 
@@ -163,14 +163,14 @@ Les programmes VIP génèrent un engagement fort de la part des clients de premi
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours cross-canal avec prise de décision[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md). Cette approche associe l’orchestration des parcours à la prise de décision en temps réel pour la sélection des offres, ce qui permet de s’assurer que chaque client VIP reçoit l’offre exclusive la plus pertinente sur chaque canal. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion entre les canaux pour éviter les offres en double et lorsque la sélection d’offres nécessite des règles d’éligibilité et des contraintes métier - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour régir l’offre exclusive que chaque VIP reçoit.
+Utilisez le Parcours cross-canal [avec le modèle Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md). Cette approche associe l’orchestration des parcours à la prise de décision en temps réel pour la sélection des offres, ce qui permet de s’assurer que chaque client VIP reçoit l’offre exclusive la plus pertinente sur chaque canal. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion entre les canaux pour éviter les offres en double et lorsque la sélection d’offres nécessite des règles d’éligibilité et des contraintes métier - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour régir l’offre exclusive que chaque VIP reçoit.
 
 ### Considérations techniques
 
 - Les critères de segmentation de VIP doivent être clairement définis à l’aide des mesures de récence, de fréquence et de valeur monétaire. De plus, les segments doivent être actualisés suffisamment fréquemment pour capturer les clients récemment qualifiés ou disqualifiés.
 - Les offres exclusives doivent être appliquées au point de rachat (web, application, boutique) pour empêcher les clients non VIP d’y accéder, ce qui nécessite l’intégration aux systèmes de promotion et de tarification.
 - Les préférences de canal varient considérablement entre les clients à forte valeur ajoutée. Certains préfèrent les e-mails, d’autres répondent aux notifications de l’application ou au publipostage direct. Le parcours doit donc adapter les canaux de diffusion en fonction des engagements passés.
-- [!DNL Journey Optimizer] prise de décision doit se coordonner entre les canaux pour empêcher un client VIP de recevoir simultanément la même offre par e-mail, push et SMS.
+- La prise de décision [!DNL Journey Optimizer] doit se coordonner entre les canaux pour empêcher un client VIP de recevoir simultanément la même offre par e-mail, push et SMS.
 
 
 ## Notifications de rupture de stock
@@ -183,14 +183,14 @@ Les notifications de retour en stock permettent d’atteindre des taux de conver
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Cette approche déclenche des notifications sur les événements de retour en stock, comparant les mises à jour d’inventaire aux inscriptions aux notifications du client pour fournir des alertes en temps opportun. Il s’agit du modèle approprié, car le déclencheur est un événement de système d’inventaire discret, la diffusion est critique (l’inventaire peut à nouveau se vendre rapidement) et la communication est une notification unique plutôt qu’un parcours continu.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Cette approche déclenche des notifications sur les événements de retour en stock, comparant les mises à jour d’inventaire aux inscriptions aux notifications du client pour fournir des alertes en temps opportun. Il s’agit du modèle approprié, car le déclencheur est un événement de système d’inventaire discret, la diffusion est critique (l’inventaire peut à nouveau se vendre rapidement) et la communication est une notification unique plutôt qu’un parcours continu.
 
 ### Considérations techniques
 
 - La surveillance des stocks doit détecter rapidement les événements de réapprovisionnement ; des retards, même de quelques heures, peuvent entraîner la revente du produit avant que les clients avisés aient la chance d&#39;acheter.
 - Lorsqu’un produit populaire est réapprovisionné en quantité limitée, les notifications doivent être échelonnées ou hiérarchisées par date d’inscription afin d’éviter d’envoyer des alertes à plus de clients que le stock disponible ne peut en servir.
 - Le mécanisme d’abonnement aux notifications doit capturer les préférences de canal (e-mail ou message texte) et respecter les exigences d’opt-in pour chaque canal, en particulier pour les SMS.
-- [!DNL Real-Time Customer Data Platform] attributs de profil doivent effectuer le suivi des produits surveillés par chaque client afin d’éviter les notifications en double si le même produit fait l’objet de plusieurs réapprovisionnements.
+- Les attributs de profil [!DNL Real-Time Customer Data Platform] doivent effectuer le suivi des produits surveillés par chaque client afin d’éviter les notifications en double si le même produit fait l’objet de plusieurs réapprovisionnements.
 
 ## Conseillère produit AI
 
@@ -202,7 +202,7 @@ Les détaillants qui utilisent la découverte conversationnelle guidée constate
 
 ### Mise en œuvre
 
-Utilisez le modèle [Expérience de conversation &#x200B;](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md). Cette approche déploie Product Advisor Agent par rapport à un catalogue de produits structuré, en utilisant AEP Agent Orchestrator et des données de profil client en temps réel pour générer des recommandations de produits personnalisées et sécurisées par la marque grâce à un dialogue naturel. Il s’agit du modèle approprié lorsque l’objectif est une découverte conversationnelle interactive à plusieurs tours pilotée par les besoins exprimés par le client ou la cliente, et qui se distingue des messages déclenchés par un événement, qui sont unidirectionnels et réactifs à une action spécifique, ainsi que des expériences web personnalisées, qui affichent des recommandations de manière passive plutôt que d’engager la conversation avec les clientes et clients. Cela nécessite une configuration d’AEP Agent Orchestrator et de la gouvernance de marque.
+Utilisez le modèle [Expérience de conversation Brand Concierge](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md). Cette approche déploie Product Advisor Agent par rapport à un catalogue de produits structuré, en utilisant AEP Agent Orchestrator et des données de profil client en temps réel pour générer des recommandations de produits personnalisées et sécurisées par la marque grâce à un dialogue naturel. Il s’agit du modèle approprié lorsque l’objectif est une découverte conversationnelle interactive à plusieurs tours pilotée par les besoins exprimés par le client ou la cliente, et qui se distingue des messages déclenchés par un événement, qui sont unidirectionnels et réactifs à une action spécifique, ainsi que des expériences web personnalisées, qui affichent des recommandations de manière passive plutôt que d’engager la conversation avec les clientes et clients. Cela nécessite une configuration d’AEP Agent Orchestrator et de la gouvernance de marque.
 
 ### Considérations techniques
 
@@ -222,7 +222,7 @@ Les équipes de marketing de vente au détail qui passent de l’attribution Der
 
 ### Mise en œuvre
 
-Utilisez le modèle [Customer Analytics et génération d’Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Cette approche connecte les données d’événement en ligne et hors ligne (clics web, engagements par e-mail, transactions de fidélité et enregistrements de point de vente) à Customer Journey Analytics, où les modèles d’attribution peuvent être configurés et comparés sur l’ensemble du chemin d’achat. Il s’agit du modèle approprié lorsque l’objectif est de mesurer et de générer insight sur un parcours multicanal complexe, plutôt que d’activer des audiences ou de déclencher des messages, et lorsque l’analyse nécessite Customer Journey Analytics plutôt qu’un CDP ou un outil d’orchestration de campagnes.
+Utilisez le modèle [Customer Analytics et génération Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Cette approche connecte les données d’événement en ligne et hors ligne (clics web, engagements par e-mail, transactions de fidélité et enregistrements de point de vente) à Customer Journey Analytics, où les modèles d’attribution peuvent être configurés et comparés sur l’ensemble du chemin d’achat. Il s’agit du modèle approprié lorsque l’objectif est de mesurer et de générer insight sur un parcours multicanal complexe, plutôt que d’activer des audiences ou de déclencher des messages, et lorsque l’analyse nécessite Customer Journey Analytics plutôt qu’un CDP ou un outil d’orchestration de campagnes.
 
 ### Considérations techniques
 
@@ -260,7 +260,7 @@ La suppression des clients existants des campagnes d’acquisition réduit les d
 
 ### Mise en œuvre
 
-Utilisez le modèle [Audience Activation vers les destinations](/help/blueprints/use-case-patterns/audience-building-activation/audience-activation-to-destinations.md) pour publier fréquemment des audiences d’exclusion (acheteurs récents, abonnés actifs, clients à forte valeur ajoutée) vers chaque destination de médias achetés. Il s’agit du modèle approprié lorsque l’objectif est la publication de segments pour la suppression plutôt que d’orchestrer un parcours face au client.
+Utilisez le modèle [Audience Activation vers les destinations](/help/blueprints/use-case-patterns/audience-building-activation/audience-activation-to-destinations.md) pour publier fréquemment les audiences d’exclusion (acheteurs récents, abonnés actifs, clients à forte valeur ajoutée) vers chaque destination de médias achetés. Il s’agit du modèle approprié lorsque l’objectif est la publication de segments pour la suppression plutôt que d’orchestrer un parcours face au client.
 
 ### Considérations techniques
 
@@ -299,7 +299,7 @@ Les détaillants qui proposent des expériences personnalisées aux visiteurs an
 
 ### Mise en œuvre
 
-Utilisez le modèle Personalization Web de visiteur anonyme[&#128279;](/help/blueprints/use-case-patterns/personalization/anonymous-visitor-web-personalization.md) pour évaluer les signaux comportementaux en session à la périphérie et diffuser des variations de contenu pertinentes sans nécessiter d’authentification. Il s’agit du modèle approprié lorsque la personnalisation doit fonctionner immédiatement à partir de la première interaction sans dépendre d’un profil persistant, en particulier pour le trafic d’acquisition et les visiteurs qui ne se sont pas encore connectés.
+Utilisez le modèle [Personalization Web de visiteur anonyme](/help/blueprints/use-case-patterns/personalization/anonymous-visitor-web-personalization.md) pour évaluer les signaux comportementaux en session à la périphérie et diffuser des variations de contenu pertinentes sans nécessiter d’authentification. Il s’agit du modèle approprié lorsque la personnalisation doit fonctionner immédiatement à partir de la première interaction sans dépendre d’un profil persistant, en particulier pour le trafic d’acquisition et les visiteurs qui ne se sont pas encore connectés.
 
 ### Considérations techniques
 
@@ -318,7 +318,7 @@ Les programmes de la série de bienvenue entraînent des améliorations signific
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré en plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour concevoir une séquence d’intégration de plusieurs jours avec des étapes d’attente, l’embranchement des canaux en fonction de l’engagement et la suppression lorsque le premier objectif d’achat est atteint. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux de communication séquencé et espacé dans le temps avec une logique conditionnelle. Un seul message déclenché est insuffisant pour guider un nouveau client tout au long de l’expérience d’intégration.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour concevoir une séquence d’intégration de plusieurs jours avec des étapes d’attente, l’embranchement des canaux en fonction de l’engagement et la suppression lorsque le premier objectif d’achat est atteint. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux de communication séquencé et espacé dans le temps avec une logique conditionnelle. Un seul message déclenché est insuffisant pour guider un nouveau client tout au long de l’expérience d’intégration.
 
 ### Considérations techniques
 
@@ -337,7 +337,7 @@ Les programmes d’abandon de panier bien exécutés récupèrent une part signi
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour répondre à l’événement d’abandon de panier par une communication déclenchée immédiatement pendant que le plan d’achat est toujours actif. Il s’agit du modèle approprié lorsqu’une action client discrète est le déclencheur et que l’exigence principale est une réponse personnalisée en temps opportun, plutôt qu’une séquence de maturation de plusieurs semaines ou une prise de décision d’offre complexe avec des contraintes commerciales.
+Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour répondre à l’événement d’abandon de panier par une communication déclenchée immédiatement alors que le plan d’achat est toujours actif. Il s’agit du modèle approprié lorsqu’une action client discrète est le déclencheur et que l’exigence principale est une réponse personnalisée en temps opportun, plutôt qu’une séquence de maturation de plusieurs semaines ou une prise de décision d’offre complexe avec des contraintes commerciales.
 
 ### Considérations techniques
 
@@ -357,7 +357,7 @@ Les détaillants disposant de parcours post-achat structurés constatent une am�
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré en plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour orchestrer une séquence de communications après achat programmées selon des jalons clés : confirmation de commande, expédition, livraison et suivi après livraison. Il s’agit du modèle approprié lorsque le cas d’utilisation s’étend sur plusieurs jours avec plusieurs objectifs : un seul message déclenché ne peut pas s’adapter au processus allant de la confirmation transactionnelle à la création de fidélité, en passant par la révision de la sollicitation.
+Utilisez le modèle de [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour orchestrer une séquence de communications après achat programmée selon des jalons clés : confirmation de commande, expédition, livraison et suivi après livraison. Il s’agit du modèle approprié lorsque le cas d’utilisation s’étend sur plusieurs jours avec plusieurs objectifs : un seul message déclenché ne peut pas s’adapter au processus allant de la confirmation transactionnelle à la création de fidélité, en passant par la révision de la sollicitation.
 
 ### Considérations techniques
 
@@ -376,7 +376,7 @@ Les campagnes de mise à niveau du niveau de fidélité augmentent le volume des
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré en plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour créer une campagne de proximité au niveau qui rejoint les clients lorsqu&#39;ils atteignent un seuil de dépenses défini sous leur niveau suivant et les guide à travers une séquence de messages d&#39;avantages et d&#39;offres d&#39;incentives. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite de surveiller un attribut de profil calculé au fil du temps et d’orchestrer une campagne à plusieurs étapes liée à la progression du client ou de la cliente vers un objectif.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour créer une campagne de proximité de niveau qui entre en contact avec les clients lorsqu’ils atteignent un seuil de dépenses défini sous leur niveau suivant et les guide à travers une séquence de messages d’avantages et d’offres d’incitation. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite de surveiller un attribut de profil calculé au fil du temps et d’orchestrer une campagne à plusieurs étapes liée à la progression du client ou de la cliente vers un objectif.
 
 ### Considérations techniques
 
@@ -395,7 +395,7 @@ Les détaillants disposant de fonctionnalités d’orchestration cross-canal enr
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours cross-canal avec prise de décision[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour créer des campagnes qui acheminent les clients par le biais de séquences de canal personnalisées en fonction de leur historique d’engagement, de leurs préférences de canal et de signaux de réponse en temps réel. Il s’agit du modèle approprié lorsque la campagne nécessite une sélection d’offres régie, un routage des préférences de canal et un embranchement dynamique basé sur l’engagement en parcours, plutôt qu’une séquence fixe envoyée à tous les destinataires de la campagne.
+Utilisez le modèle de Parcours cross-canal [avec prise de décision](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour créer des campagnes qui acheminent les clients par le biais de séquences de canal personnalisées en fonction de leur historique d’engagement, de leurs préférences de canal et de leurs signaux de réponse en temps réel. Il s’agit du modèle approprié lorsque la campagne nécessite une sélection d’offres régie, un routage des préférences de canal et un embranchement dynamique basé sur l’engagement en parcours, plutôt qu’une séquence fixe envoyée à tous les destinataires de la campagne.
 
 ### Considérations techniques
 
@@ -414,7 +414,7 @@ Les détaillants disposant de capacités de conciergerie IA signalent une améli
 
 ### Mise en œuvre
 
-Utilisez le modèle [Expérience de conversation &#x200B;](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md) pour déployer un agent d’IA régi basé sur les données de catalogue de produits, les directives de marque et le contexte du profil client en temps réel. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite une interaction en langage naturel sur un ensemble de produits dynamique volumineux, plutôt qu’un chatbot scripté avec des intentions fixes ou un modèle correspondant à un canal spécifique comme l’e-mail.
+Utilisez le modèle [Brand Concierge Conversational Experience](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md) pour déployer un agent d’IA régi basé sur les données de catalogue de produits, les directives de marque et le contexte du profil client en temps réel. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite une interaction en langage naturel sur un ensemble de produits dynamique volumineux, plutôt qu’un chatbot scripté avec des intentions fixes ou un modèle correspondant à un canal spécifique comme l’e-mail.
 
 ### Considérations techniques
 

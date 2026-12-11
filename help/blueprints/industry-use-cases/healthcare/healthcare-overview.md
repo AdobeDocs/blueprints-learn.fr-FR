@@ -20,7 +20,7 @@ ht-degree: 0%
 Les établissements de santé utilisent Adobe Experience Platform pour créer des profils de patients unifiés et fournir des communications personnalisées et opportunes sur chaque point de contact. En reliant les données cliniques, comportementales et de préférences au même endroit, les équipes soignantes peuvent impliquer les patients plus efficacement, tout en maintenant les normes les plus élevées en matière de confidentialité et de conformité.
 
 >[!IMPORTANT]
->Les cas d’utilisation liés aux soins de santé impliquent des informations de santé protégées (IPS) soumises à la loi HIPAA et aux autres réglementations en vigueur. Avant d’implémenter l’un de ces modèles, assurez-vous que [!DNL Adobe Experience Platform] est configuré en tant que service éligible au HIPAA et qu’un accord d’association commerciale (BAA) est en place avec Adobe. Les considérations techniques de chaque section mettent en évidence les principales exigences de conformité, mais ne sont pas exhaustives. Collaborez avec vos équipes juridiques, de conformité et de sécurité pour valider votre mise en œuvre par rapport à toutes les exigences réglementaires applicables.
+>Les cas d’utilisation liés aux soins de santé impliquent des informations de santé protégées (IPS) soumises à la loi HIPAA et aux autres réglementations en vigueur. Avant d’implémenter l’un de ces modèles, assurez-vous que [!DNL Adobe Experience Platform] est configuré en tant que service éligible à la loi HIPAA et qu’un accord d’association commerciale (BAA) est en place avec Adobe. Les considérations techniques de chaque section mettent en évidence les principales exigences de conformité, mais ne sont pas exhaustives. Collaborez avec vos équipes juridiques, de conformité et de sécurité pour valider votre mise en œuvre par rapport à toutes les exigences réglementaires applicables.
 
 ## Automatisation des rappels de rendez-vous
 
@@ -32,7 +32,7 @@ Les organisations qui mettent en œuvre des rappels de rendez-vous automatisés 
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les événements de création de rendez-vous et de mise à jour du système de planification servent de déclencheurs naturels pour des messages de rappel opportuns et pertinents. Il s’agit du modèle approprié lorsqu’un événement de rendez-vous discret est le déclencheur et que la réponse requise est une notification unique et urgente, plutôt qu’une séquence d’engagement soutenue, car les patients ont besoin d’une confirmation immédiate sans étapes de suivi.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les événements de création de rendez-vous et de mise à jour du système de planification servent de déclencheurs naturels pour des messages de rappel opportuns et pertinents. Il s’agit du modèle approprié lorsqu’un événement de rendez-vous discret est le déclencheur et que la réponse requise est une notification unique et urgente, plutôt qu’une séquence d’engagement soutenue, car les patients ont besoin d’une confirmation immédiate sans étapes de suivi.
 
 ### Considérations techniques
 
@@ -52,7 +52,7 @@ Les campagnes personnalisées d&#39;observance des médicaments contribuent à a
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré à plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). L’observance médicamenteuse nécessite une approche multipoint soutenue, avec des rappels croissants, des points de contact éducatifs et des bilans de suivi tout au long du plan de traitement. Il s’agit du schéma approprié, car la gestion des médicaments nécessite un flux séquentiel de plusieurs messages sur plusieurs jours ou semaines, avec une ramification conditionnelle basée sur les événements de remplissage et les signaux d’engagement. Un seul message déclenché ne peut pas s’adapter à la logique de dépendance entre les étapes éducatives et les chemins d’escalade.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). L’observance médicamenteuse nécessite une approche multipoint soutenue, avec des rappels croissants, des points de contact éducatifs et des bilans de suivi tout au long du plan de traitement. Il s’agit du schéma approprié, car la gestion des médicaments nécessite un flux séquentiel de plusieurs messages sur plusieurs jours ou semaines, avec une ramification conditionnelle basée sur les événements de remplissage et les signaux d’engagement. Un seul message déclenché ne peut pas s’adapter à la logique de dépendance entre les étapes éducatives et les chemins d’escalade.
 
 ### Considérations techniques
 
@@ -92,7 +92,7 @@ Les campagnes automatisées de suivi post-visite permettent d’améliorer les t
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les événements de fin de visite du système de dossiers de santé électroniques constituent un déclencheur naturel et opportun pour des communications de suivi adaptées au type de rencontre. Il s’agit du modèle approprié lorsqu’un événement de fin de visite distinct est le déclencheur et que la réponse requise est un suivi immédiat adapté au type de rencontre, plutôt qu’une séquence à plusieurs étapes, puisque chaque visite génère son propre besoin de suivi indépendant.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les événements de fin de visite du système de dossiers de santé électroniques constituent un déclencheur naturel et opportun pour des communications de suivi adaptées au type de rencontre. Il s’agit du modèle approprié lorsqu’un événement de fin de visite distinct est le déclencheur et que la réponse requise est un suivi immédiat adapté au type de rencontre, plutôt qu’une séquence à plusieurs étapes, puisque chaque visite génère son propre besoin de suivi indépendant.
 
 ### Considérations techniques
 
@@ -112,7 +112,7 @@ Les nouveaux parcours automatisés d’intégration des patients contribuent à 
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré à plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). L’intégration du patient est un processus naturellement séquentiel à plusieurs étapes où chaque communication s’appuie sur la précédente et s’adapte selon que le patient a terminé ou non des actions clés. Il s’agit du modèle approprié, car l’intégration nécessite un flux dépendant séquencé sur plusieurs jours avec embranchement en fonction des actions du patient (activation du portail, achèvement du formulaire). Une approche par message unique ou par lots ne peut pas s’adapter aux interdépendances entre les étapes ni à l’achèvement progressif.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). L’intégration du patient est un processus naturellement séquentiel à plusieurs étapes où chaque communication s’appuie sur la précédente et s’adapte selon que le patient a terminé ou non des actions clés. Il s’agit du modèle approprié, car l’intégration nécessite un flux dépendant séquencé sur plusieurs jours avec embranchement en fonction des actions du patient (activation du portail, achèvement du formulaire). Une approche par message unique ou par lots ne peut pas s’adapter aux interdépendances entre les étapes ni à l’achèvement progressif.
 
 ### Considérations techniques
 
@@ -132,7 +132,7 @@ La diffusion personnalisée de contenu médical permet d’obtenir des taux d’
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours cross-canal avec prise de décision[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md). La diffusion des contenus relatifs à l’intégrité s’appuie sur une prise de décision en temps réel qui sélectionne les contenus les plus pertinents pour chaque patient en fonction de ses affections, préférences et engagements passés, diffusés par le biais de son canal préféré. Il s’agit du modèle approprié lorsque la sélection de contenu doit tenir compte des conditions du patient, des préférences de consentement et des préférences de canal, tout en empêchant la diffusion en double ou fastidieuse. L’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour faire correspondre l’inventaire de contenu dynamique aux besoins individuels des patients.
+Utilisez le Parcours cross-canal [avec le modèle Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md). La diffusion des contenus relatifs à l’intégrité s’appuie sur une prise de décision en temps réel qui sélectionne les contenus les plus pertinents pour chaque patient en fonction de ses affections, préférences et engagements passés, diffusés par le biais de son canal préféré. Il s’agit du modèle approprié lorsque la sélection de contenu doit tenir compte des conditions du patient, des préférences de consentement et des préférences de canal, tout en empêchant la diffusion en double ou fastidieuse. L’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel nécessaire pour faire correspondre l’inventaire de contenu dynamique aux besoins individuels des patients.
 
 ### Considérations techniques
 
@@ -152,7 +152,7 @@ Les notifications automatisées de résultats de laboratoire permettent d&#39;au
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). La disponibilité des résultats de laboratoire est un événement discret qui nécessite une notification immédiate et unique via le canal préféré du patient. Il s&#39;agit du bon schéma lorsqu&#39;un événement de résultat de laboratoire discret est le déclencheur et que la réponse requise est une notification unique et immédiate, plutôt qu&#39;une séquence de messages multiples, puisque les patients ont besoin d&#39;une alerte rapide pour vérifier leur portail sans communications de suivi supplémentaires.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). La disponibilité des résultats de laboratoire est un événement discret qui nécessite une notification immédiate et unique via le canal préféré du patient. Il s&#39;agit du bon schéma lorsqu&#39;un événement de résultat de laboratoire discret est le déclencheur et que la réponse requise est une notification unique et immédiate, plutôt qu&#39;une séquence de messages multiples, puisque les patients ont besoin d&#39;une alerte rapide pour vérifier leur portail sans communications de suivi supplémentaires.
 
 ### Considérations techniques
 
@@ -172,7 +172,7 @@ La vérification proactive de la couverture d&#39;assurance se traduit par une a
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les événements de planification des rendez-vous servent de déclencheur pour lancer la vérification de la couverture et communiquer les résultats au patient avant la visite. Il s’agit du schéma approprié lorsqu’un événement de planification de rendez-vous discret est le déclencheur et que la réponse requise est une notification unique et urgente concernant la couverture, plutôt qu’une séquence d’engagement à plusieurs étapes, puisque le patient a besoin d’un message clair avant son rendez-vous.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les événements de planification des rendez-vous servent de déclencheur pour lancer la vérification de la couverture et communiquer les résultats au patient avant la visite. Il s’agit du schéma approprié lorsqu’un événement de planification de rendez-vous discret est le déclencheur et que la réponse requise est une notification unique et urgente concernant la couverture, plutôt qu’une séquence d’engagement à plusieurs étapes, puisque le patient a besoin d’un message clair avant son rendez-vous.
 
 ### Considérations techniques
 
@@ -192,7 +192,7 @@ Les rappels de rendez-vous de télésanté personnalisés aident à améliorer l
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les rendez-vous de télésanté fournissent un déclencheur naturel pour des rappels opportuns qui incluent des détails de connexion et des conseils de préparation. C&#39;est la bonne façon de procéder lorsqu&#39;un événement de rendez-vous de télésanté distinct est le déclencheur et que la réponse requise est un rappel unique et immédiat accompagné de conseils techniques, plutôt qu&#39;une séquence à plusieurs étapes, puisque les patients ont besoin d&#39;instructions claires avant le rendez-vous sans message de suivi ultérieur.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md). Les rendez-vous de télésanté fournissent un déclencheur naturel pour des rappels opportuns qui incluent des détails de connexion et des conseils de préparation. C&#39;est la bonne façon de procéder lorsqu&#39;un événement de rendez-vous de télésanté distinct est le déclencheur et que la réponse requise est un rappel unique et immédiat accompagné de conseils techniques, plutôt qu&#39;une séquence à plusieurs étapes, puisque les patients ont besoin d&#39;instructions claires avant le rendez-vous sans message de suivi ultérieur.
 
 ### Considérations techniques
 
@@ -212,7 +212,7 @@ Les campagnes d&#39;engagement personnalisées du programme de mieux-être perme
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré à plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Les programmes de bien-être sont des expériences d’engagement soutenu avec plusieurs jalons, défis et points de contact de récompense qui nécessitent une orchestration adaptative basée sur la participation et les progrès du patient. Il s’agit du modèle approprié, car les programmes de bien-être nécessitent un flux séquentiel et multi-messages sur une période prolongée avec embranchement conditionnel basé sur les jalons de participation et les schémas d’engagement. Les messages déclenchés par un événement ne peuvent pas gérer l’orchestration adaptative prolongée nécessaire pour ajuster les défis et les récompenses en fonction du suivi continu des progrès.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). Les programmes de bien-être sont des expériences d’engagement soutenu avec plusieurs jalons, défis et points de contact de récompense qui nécessitent une orchestration adaptative basée sur la participation et les progrès du patient. Il s’agit du modèle approprié, car les programmes de bien-être nécessitent un flux séquentiel et multi-messages sur une période prolongée avec embranchement conditionnel basé sur les jalons de participation et les schémas d’engagement. Les messages déclenchés par un événement ne peuvent pas gérer l’orchestration adaptative prolongée nécessaire pour ajuster les défis et les récompenses en fonction du suivi continu des progrès.
 
 ### Considérations techniques
 
@@ -232,7 +232,7 @@ Des communications efficaces de coordination des équipes de soins permettent d&
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré à plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). La coordination de l&#39;équipe de soins implique plusieurs parties prenantes et des flux de communication continus qui doivent s&#39;adapter en fonction des jalons du plan de soins, des changements de statut du patient et des actions du fournisseur. Il s’agit du modèle approprié, car la coordination des soins nécessite des flux de messages adaptatifs à plusieurs étapes qui se divisent en fonction des jalons du plan de soins et des actions des prestataires de services de plusieurs parties prenantes. Un message unique ou un modèle plus simple ne peut pas s’adapter aux interdépendances complexes et au routage des messages en fonction des rôles nécessaires entre les équipes cliniques.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md). La coordination de l&#39;équipe de soins implique plusieurs parties prenantes et des flux de communication continus qui doivent s&#39;adapter en fonction des jalons du plan de soins, des changements de statut du patient et des actions du fournisseur. Il s’agit du modèle approprié, car la coordination des soins nécessite des flux de messages adaptatifs à plusieurs étapes qui se divisent en fonction des jalons du plan de soins et des actions des prestataires de services de plusieurs parties prenantes. Un message unique ou un modèle plus simple ne peut pas s’adapter aux interdépendances complexes et au routage des messages en fonction des rôles nécessaires entre les équipes cliniques.
 
 ### Considérations techniques
 
@@ -252,7 +252,7 @@ Comprendre où les patients abandonnent les parcours de soins et quels segments 
 
 ### Mise en œuvre
 
-Utilisez le modèle [Customer Analytics et génération d’Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Cette approche connecte les données comportementales web et de portail, les enregistrements de système de rendez-vous et les données de demandes de soins à Customer Journey Analytics, où l’analyse des abandons mesure la chute à chaque planification ou étape de soins et l’analyse des cohortes identifie les segments de membres ayant les taux d’observance des soins les plus faibles. Il s’agit du bon modèle lorsque l’objectif est la génération d’insight et l’analyse au niveau de la population (comprendre où les parcours se répartissent et qui est le plus à risque), plutôt que de déclencher des actions de sensibilisation ou d’activer une liste de suppression.
+Utilisez le modèle [Customer Analytics et génération Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Cette approche connecte les données comportementales web et de portail, les enregistrements de système de rendez-vous et les données de demandes de soins à Customer Journey Analytics, où l’analyse des abandons mesure la chute à chaque planification ou étape de soins et l’analyse des cohortes identifie les segments de membres ayant les taux d’observance des soins les plus faibles. Il s’agit du bon modèle lorsque l’objectif est la génération d’insight et l’analyse au niveau de la population (comprendre où les parcours se répartissent et qui est le plus à risque), plutôt que de déclencher des actions de sensibilisation ou d’activer une liste de suppression.
 
 ### Considérations techniques
 
@@ -272,7 +272,7 @@ La personnalisation de l&#39;expérience du portail patient en fonction du compo
 
 ### Mise en œuvre
 
-Utilisez le modèle [recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Les signaux comportementaux en session émis à partir du portail authentifié, notamment les pages vues du contenu, l&#39;utilisation des outils de santé, l&#39;engagement sur les sujets les plus fréquemment abordés et l&#39;activité de planification des rendez-vous, forment un modèle de recommandation qui permet d&#39;afficher les ressources les plus pertinentes pour chaque patient en fonction de ce qu&#39;il explore activement, sans avoir besoin de données cliniques comme entrée. Il s’agit du modèle approprié lorsque la personnalisation est pilotée par des signaux comportementaux implicites au sein d’une session authentifiée et que l’objectif est le classement de pertinence d’un catalogue de contenu et de ressources, plutôt que la prise de décision d’éligibilité régie, ce qui est plus approprié lorsque les critères cliniques doivent déterminer ce qu’un patient voit.
+Utilisez le modèle de [recommandation comportementale](/help/blueprints/use-case-patterns/personalization/behavioral-recommendation.md). Les signaux comportementaux en session émis à partir du portail authentifié, notamment les pages vues du contenu, l&#39;utilisation des outils de santé, l&#39;engagement sur les sujets les plus fréquemment abordés et l&#39;activité de planification des rendez-vous, forment un modèle de recommandation qui permet d&#39;afficher les ressources les plus pertinentes pour chaque patient en fonction de ce qu&#39;il explore activement, sans avoir besoin de données cliniques comme entrée. Il s’agit du modèle approprié lorsque la personnalisation est pilotée par des signaux comportementaux implicites au sein d’une session authentifiée et que l’objectif est le classement de pertinence d’un catalogue de contenu et de ressources, plutôt que la prise de décision d’éligibilité régie, ce qui est plus approprié lorsque les critères cliniques doivent déterminer ce qu’un patient voit.
 
 ### Considérations techniques
 
@@ -291,7 +291,7 @@ Les établissements de santé disposant de programmes automatisés de rappels de
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour répondre aux événements de planification de rendez-vous avec des rappels personnalisés et opportuns programmés à intervalles optimaux avant la date du rendez-vous. Il s’agit du modèle approprié lorsque la communication est déclenchée par un événement spécifique d’interaction avec le patient et que la réponse est un message personnalisé sensible au temps, plutôt qu’une séquence d’évolution de plusieurs semaines ou une sélection d’offres complexe.
+Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour répondre aux événements de planification de rendez-vous avec des rappels personnalisés opportuns programmés à intervalles optimaux avant la date du rendez-vous. Il s’agit du modèle approprié lorsque la communication est déclenchée par un événement spécifique d’interaction avec le patient et que la réponse est un message personnalisé sensible au temps, plutôt qu’une séquence d’évolution de plusieurs semaines ou une sélection d’offres complexe.
 
 ### Considérations techniques
 

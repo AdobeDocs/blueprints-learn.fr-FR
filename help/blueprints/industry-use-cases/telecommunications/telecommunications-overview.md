@@ -29,7 +29,7 @@ Les organisations qui mettent en œuvre des recommandations de mise à niveau de
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours cross-canal avec prise de décision[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour orchestrer des parcours de mise à niveau qui évaluent l’éligibilité de chaque abonné, ses préférences d’appareil et son affinité de canal, afin de fournir des offres de mise à niveau personnalisées par le biais d’e-mails, de notifications d’application et d’expériences en magasin. Il s’agit du bon modèle lorsque la sélection des offres doit tenir compte des fenêtres d’éligibilité de l’appareil, des préférences de canal et des contraintes d’inventaire, des contraintes qui nécessitent une logique de prise de décision régie plutôt que de simples recommandations comportementales.
+Utilisez le Parcours cross-canal [avec modèle Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour orchestrer des parcours de mise à niveau qui évaluent l’éligibilité de chaque abonné, ses préférences d’appareil et son affinité de canal, afin de diffuser des offres de mise à niveau personnalisées par e-mail, des notifications d’application et des expériences en magasin. Il s’agit du bon modèle lorsque la sélection des offres doit tenir compte des fenêtres d’éligibilité de l’appareil, des préférences de canal et des contraintes d’inventaire, des contraintes qui nécessitent une logique de prise de décision régie plutôt que de simples recommandations comportementales.
 
 ### Considérations techniques
 
@@ -49,7 +49,7 @@ Les campagnes d’optimisation des plans améliorent les taux de modification de
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré en plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour créer une campagne multipoint qui identifie les incohérences entre l’utilisation et la planification, informe les abonnés sur les meilleures options et les guide tout au long du processus de changement de planification avec des suivis opportuns. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel de plusieurs messages sur plusieurs jours avec un embranchement conditionnel basé sur l’engagement des abonnés et l’adoption du plan. Un message unique ne peut pas s’adapter au parcours éducatif et à la logique de dépendance entre les étapes de formation et de conversion.
+Utilisez le modèle [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour créer une campagne multipoint qui identifie les incohérences entre l’utilisation et la planification, informe les abonnés sur de meilleures options et les guide tout au long du processus de changement de planification avec des suivis opportuns. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel de plusieurs messages sur plusieurs jours avec un embranchement conditionnel basé sur l’engagement des abonnés et l’adoption du plan. Un message unique ne peut pas s’adapter au parcours éducatif et à la logique de dépendance entre les étapes de formation et de conversion.
 
 ### Considérations techniques
 
@@ -69,7 +69,7 @@ Les programmes de prévention du taux de résiliation ciblant les abonnés à fo
 
 ### Mise en œuvre
 
-Utilisez le modèle [Cross-Channel Parcours with Decisioning](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour surveiller les signaux de risque d’attrition en temps réel, déterminer la meilleure offre de rétention pour chaque abonné et orchestrer des activités de sensibilisation personnalisées sur les canaux numériques et le centre d’appels. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion sur des canaux numériques et assistés par un agent pour éviter les offres de rétention en double et lorsque la sélection d’offres nécessite une évaluation des risques et des contraintes commerciales - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel ou la coordination d’agent nécessaire.
+Utilisez le modèle de Parcours cross-canal [avec prise de décision](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour surveiller les signaux de risque d’attrition en temps réel, déterminer la meilleure offre de rétention pour chaque abonné et orchestrer des actions de sensibilisation personnalisées sur les canaux numériques et le centre d’appel. Il s’agit du modèle approprié lorsque le parcours doit coordonner la diffusion sur des canaux numériques et assistés par un agent pour éviter les offres de rétention en double et lorsque la sélection d’offres nécessite une évaluation des risques et des contraintes commerciales - l’orchestration à plusieurs étapes ne fournit pas à elle seule la couche de prise de décision en temps réel ou la coordination d’agent nécessaire.
 
 ### Considérations techniques
 
@@ -89,7 +89,7 @@ Des parcours d’intégration bien conçus entraînent des taux d’activation d
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours orchestré en plusieurs étapes[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour créer une expérience d’intégration séquentielle qui s’adapte en fonction du type de forfait, de l’appareil et de l’engagement de chaque abonné par rapport aux étapes d’intégration précédentes. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel de plusieurs messages sur plusieurs jours avec un embranchement conditionnel basé sur la découverte et l’engagement des fonctionnalités. Un message déclenché unique ne peut pas s’adapter à la logique de dépendance adaptative entre les étapes d’intégration basées sur le plan de l’abonné et le type d’appareil.
+Utilisez le modèle de [Parcours orchestré en plusieurs étapes](/help/blueprints/use-case-patterns/campaign-management-orchestration/multi-step-orchestrated-journey.md) pour créer une expérience d’intégration séquentielle qui s’adapte en fonction du type de forfait, de l’appareil et de l’engagement de chaque abonné par rapport aux étapes d’intégration précédentes. Il s’agit du modèle approprié lorsque le cas d’utilisation nécessite un flux séquentiel de plusieurs messages sur plusieurs jours avec un embranchement conditionnel basé sur la découverte et l’engagement des fonctionnalités. Un message déclenché unique ne peut pas s’adapter à la logique de dépendance adaptative entre les étapes d’intégration basées sur le plan de l’abonné et le type d’appareil.
 
 ### Considérations techniques
 
@@ -109,7 +109,7 @@ Les alertes d’utilisation proactive des données entraînent l’amélioration
 
 ### Mise en œuvre
 
-Utilisez le modèle [Message déclenché par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour envoyer des alertes en temps réel lorsque les seuils d’utilisation sont dépassés, avec des recommandations personnalisées basées sur les modèles de consommation historiques et les détails du plan de l’abonné. Il s’agit du modèle approprié lorsque le déclencheur est un événement système (dépassement de seuil d’utilisation) plutôt qu’un comportement du client et que la communication requise est immédiate et réactive plutôt qu’une séquence d’entretien soutenue.
+Utilisez le modèle [Messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour envoyer des alertes en temps réel lorsque les seuils d’utilisation sont dépassés, avec des recommandations personnalisées basées sur les modèles de consommation historiques et les détails du plan de l’abonné. Il s’agit du modèle approprié lorsque le déclencheur est un événement système (dépassement de seuil d’utilisation) plutôt qu’un comportement du client et que la communication requise est immédiate et réactive plutôt qu’une séquence d’entretien soutenue.
 
 ### Considérations techniques
 
@@ -129,7 +129,7 @@ Les notifications de panne proactives permettent d’obtenir de forts taux d’a
 
 ### Mise en œuvre
 
-Utilisez le modèle [Messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour détecter les événements réseau et informer immédiatement les abonnés affectés par le biais de leurs canaux préférés avec des détails pertinents, des délais de résolution estimés et une compensation appropriée, le cas échéant. Il s’agit du modèle approprié lorsque le déclencheur est un événement système (panne du réseau) plutôt que le comportement du client, et que la communication requise est immédiate et réactive plutôt qu’une séquence d’entretien soutenue.
+Utilisez le modèle de [messagerie déclenchée par un événement](/help/blueprints/use-case-patterns/campaign-management-orchestration/event-triggered-messaging.md) pour détecter les événements réseau et avertir immédiatement les abonnés affectés par le biais de leurs canaux préférés avec des détails pertinents, des délais de résolution estimés et une compensation appropriée, le cas échéant. Il s’agit du modèle approprié lorsque le déclencheur est un événement système (panne du réseau) plutôt que le comportement du client, et que la communication requise est immédiate et réactive plutôt qu’une séquence d’entretien soutenue.
 
 ### Considérations techniques
 
@@ -149,7 +149,7 @@ Les communications personnalisées de gestion des plans familiaux améliorent l&
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours cross-canal avec prise de décision[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour analyser l’utilisation parmi tous les membres de la famille, identifier les opportunités telles que l’ajout de lignes ou l’ajustement de limites individuelles, et fournir des recommandations personnalisées à l’administrateur du plan. Il s’agit du modèle approprié lorsque la sélection des offres doit tenir compte des autorisations de hiérarchie des familles, de l’agrégation des utilisations multi-membres et des contraintes de confidentialité, contraintes qui nécessitent une logique de prise de décision régie plutôt que de simples recommandations d’abonnés individuels.
+Utilisez le modèle de Parcours cross-canal [avec prise de décision](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour analyser l’utilisation parmi tous les membres de la famille, identifier les opportunités telles que l’ajout de lignes ou l’ajustement de limites individuelles, et fournir des recommandations personnalisées à l’administrateur du plan. Il s’agit du modèle approprié lorsque la sélection des offres doit tenir compte des autorisations de hiérarchie des familles, de l’agrégation des utilisations multi-membres et des contraintes de confidentialité, contraintes qui nécessitent une logique de prise de décision régie plutôt que de simples recommandations d’abonnés individuels.
 
 ### Considérations techniques
 
@@ -209,7 +209,7 @@ Les recommandations de services de module complémentaire personnalisés entraî
 
 ### Mise en œuvre
 
-Utilisez le modèle [&#128279;](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md) pour évaluer le profil, les services actuels et les signaux comportementaux de chaque abonné afin de déterminer l’offre complémentaire la plus pertinente et de la présenter par le canal et le moment optimaux. Il s’agit du modèle approprié lorsque la sélection des offres doit tenir compte de la propriété actuelle du service et des règles métier régissant l’éligibilité du service complémentaire. Ces règles nécessitent une logique de prise de décision régie plutôt qu’un classement par affinité comportementale uniquement.
+Utilisez le modèle [Offer Decisioning](/help/blueprints/use-case-patterns/personalization/offer-decisioning.md) pour évaluer le profil, les services actuels et les signaux comportementaux de chaque abonné afin de déterminer l’offre complémentaire la plus pertinente et de la présenter par le canal et le moment optimaux. Il s’agit du modèle approprié lorsque la sélection des offres doit tenir compte de la propriété actuelle du service et des règles métier régissant l’éligibilité du service complémentaire. Ces règles nécessitent une logique de prise de décision régie plutôt qu’un classement par affinité comportementale uniquement.
 
 ### Considérations techniques
 
@@ -229,13 +229,13 @@ Les expériences de performances réseau personnalisées améliorent l’engagem
 
 ### Mise en œuvre
 
-Utilisez le modèle [Known-Visitor Web/App Personalization](/help/blueprints/use-case-patterns/personalization/known-visitor-web-app-personalization.md) pour fournir des tableaux de bord de performances réseau personnalisés, des informations sur la couverture et des recommandations d’optimisation dans l’application et l’expérience du compte web de l’abonné. Il s’agit du modèle approprié lorsque la personnalisation est pilotée par des attributs de profil et des données d’emplacement plutôt que par un modèle d’affinité comportementale.
+Utilisez le modèle [Web/App Personalization](/help/blueprints/use-case-patterns/personalization/known-visitor-web-app-personalization.md) de visiteur connu pour fournir des tableaux de bord de performances réseau personnalisés, des informations de couverture et des recommandations d’optimisation dans l’application et l’expérience de compte web de l’abonné. Il s’agit du modèle approprié lorsque la personnalisation est pilotée par des attributs de profil et des données d’emplacement plutôt que par un modèle d’affinité comportementale.
 
 ### Considérations techniques
 
 - Intégrer des mesures de qualité du réseau et des données de couverture afin de fournir des informations de performances spécifiques à l&#39;emplacement, pertinentes pour la maison, le travail et les zones fréquemment visitées de l&#39;abonné.
 - Connectez les données de diagnostic des appareils pour offrir des recommandations de dépannage personnalisées basées sur le modèle d’appareil et la version logicielle spécifiques à l’abonné.
-- Utilisez les services Edge de [!DNL Adobe Experience Platform] pour offrir une personnalisation à faible latence dans l’expérience de l’application sans affecter les performances.
+- Utilisez les services Edge [!DNL Adobe Experience Platform] pour offrir une personnalisation à faible latence dans l’expérience de l’application sans affecter les performances.
 - Mettez en œuvre des boucles de rétroaction afin que les abonnés puissent signaler les problèmes de couverture, ce qui enrichit les données réseau tout en démontrant la réactivité à leur expérience.
 
 
@@ -249,7 +249,7 @@ Les conseils relatifs au plan de conversation réduisent le taux de perte de cli
 
 ### Mise en œuvre
 
-Utilisez le modèle [Expérience de conversation &#x200B;](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md). Cette approche déploie Product Advisor Agent par rapport au plan et au catalogue de modules complémentaires, en utilisant des données d’AEP Agent Orchestrator et du profil client en temps réel, y compris l’historique d’utilisation et les détails du plan actuel, pour guider les abonnés et abonnées à travers une sélection de plan personnalisée via un dialogue naturel. Il s’agit du modèle approprié lorsque l’objectif est une découverte conversationnelle interactive à plusieurs tours qui aide les abonnés à évaluer et à sélectionner activement le plan approprié, à la différence des messages déclenchés par un événement, qui avertissent les abonnés de manière réactive des seuils d’utilisation ou des changements de plan, et des expériences web personnalisées, qui affichent des comparaisons de plan de manière passive sans impliquer les abonnés dans une boîte de dialogue de qualification. Cela nécessite une configuration d’AEP Agent Orchestrator et de la gouvernance de marque.
+Utilisez le modèle [Expérience de conversation Brand Concierge](/help/blueprints/use-case-patterns/conversational-experience/brand-concierge-conversational-experience.md). Cette approche déploie Product Advisor Agent par rapport au plan et au catalogue de modules complémentaires, en utilisant des données d’AEP Agent Orchestrator et du profil client en temps réel, y compris l’historique d’utilisation et les détails du plan actuel, pour guider les abonnés et abonnées à travers une sélection de plan personnalisée via un dialogue naturel. Il s’agit du modèle approprié lorsque l’objectif est une découverte conversationnelle interactive à plusieurs tours qui aide les abonnés à évaluer et à sélectionner activement le plan approprié, à la différence des messages déclenchés par un événement, qui avertissent les abonnés de manière réactive des seuils d’utilisation ou des changements de plan, et des expériences web personnalisées, qui affichent des comparaisons de plan de manière passive sans impliquer les abonnés dans une boîte de dialogue de qualification. Cela nécessite une configuration d’AEP Agent Orchestrator et de la gouvernance de marque.
 
 ### Considérations techniques
 
@@ -269,7 +269,7 @@ La connexion des données d’expérience réseau aux résultats relatifs au com
 
 ### Mise en œuvre
 
-Utilisez le modèle [Customer Analytics et génération d’Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Cette approche connecte les données d’événement réseau, les enregistrements d’interaction du service client, les signaux comportementaux numériques et les événements de cycle de vie des abonnés à Customer Journey Analytics, où l’analyse corrélée identifie les seuils d’expérience réseau et les modèles de contact statistiquement associés à l’attrition et au non-renouvellement des contrats. Il s’agit du modèle approprié lorsque l’objectif est la génération d’insight et l’analyse des causes profondes (la compréhension des événements de qualité de service qui entraînent l’attrition), plutôt que le déclenchement d’une offre de rétention ou l’activation d’une audience à risque d’attrition dans une plateforme CDP.
+Utilisez le modèle [Customer Analytics et génération Insight](/help/blueprints/use-case-patterns/analysis/customer-analytics-insight-generation.md). Cette approche connecte les données d’événement réseau, les enregistrements d’interaction du service client, les signaux comportementaux numériques et les événements de cycle de vie des abonnés à Customer Journey Analytics, où l’analyse corrélée identifie les seuils d’expérience réseau et les modèles de contact statistiquement associés à l’attrition et au non-renouvellement des contrats. Il s’agit du modèle approprié lorsque l’objectif est la génération d’insight et l’analyse des causes profondes (la compréhension des événements de qualité de service qui entraînent l’attrition), plutôt que le déclenchement d’une offre de rétention ou l’activation d’une audience à risque d’attrition dans une plateforme CDP.
 
 ### Considérations techniques
 
@@ -288,7 +288,7 @@ Les fournisseurs de services de télécommunication dotés de programmes proacti
 
 ### Mise en œuvre
 
-Utilisez le modèle Parcours cross-canal avec prise de décision[&#128279;](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour créer un parcours de rétention qui identifie les abonnés à risque en fonction des scores de propension à l’attrition, sélectionne l’offre de rétention appropriée à l’aide d’une logique de prise de décision et la diffuse sur les canaux préférés de l’abonné avec des étapes de suivi si la première diffusion est ignorée. Il s’agit du modèle approprié lorsque la sélection des offres et l’orchestration des parcours sont requises ; un seul message déclenché ne peut pas s’adapter à la logique de classement des offres et au suivi multipoint nécessaires à une rétention efficace.
+Utilisez le Parcours cross-canal [avec modèle de prise de décision](/help/blueprints/use-case-patterns/campaign-management-orchestration/cross-channel-journey-with-decisioning.md) pour créer un parcours de rétention qui identifie les abonnés à risque en fonction des scores de propension à l’attrition, sélectionne l’offre de rétention appropriée à l’aide d’une logique de prise de décision et la diffuse sur les canaux préférés de l’abonné avec des étapes de suivi si la première diffusion est ignorée. Il s’agit du modèle approprié lorsque la sélection des offres et l’orchestration des parcours sont requises ; un seul message déclenché ne peut pas s’adapter à la logique de classement des offres et au suivi multipoint nécessaires à une rétention efficace.
 
 ### Considérations techniques
 
