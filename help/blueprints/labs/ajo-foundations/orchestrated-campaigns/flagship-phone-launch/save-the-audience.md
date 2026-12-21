@@ -23,9 +23,9 @@ Dans les étapes suivantes, vous allez enregistrer l’audience que vous avez cr
 
 ## Modifier la dimension
 
-1. Dans la zone de travail du workflow, cliquez sur le **+** **icône** sur la branche **Enregistrer l’audience**, puis, dans la liste des activités, sélectionnez l’activité **Modifier la dimension**
+1. Dans la zone de travail du workflow, cliquez sur l’icône **+** **icon** sur la branche **Enregistrer l’audience** et sélectionnez l’activité **Modifier la dimension** dans la liste des activités
 
-   ![Ajoutez l’activité Changement de dimension sur la branche Enregistrement d’audience](assets/save-the-audience-add-change-dimension.png)
+   ![Ajoutez l’activité Modifier la dimension sur la branche Enregistrer l’audience](assets/save-the-audience-add-change-dimension.png)
 
 
 
@@ -39,7 +39,7 @@ Dans les étapes suivantes, vous allez enregistrer l’audience que vous avez cr
 
    >[!NOTE]
    >
-   >**Pourquoi faites-vous cela, demandez-vous ?**  N’oubliez pas que pour rejoindre le profil client en temps réel (où vous enregistrez les audiences), vous devez utiliser le mapping de ciblage de profil que vous avez configuré et qui ne rejoint que le schéma Deep-Real : Compte client .
+   >**Pourquoi demandez-vous cela ?**  N’oubliez pas que pour rejoindre le profil client en temps réel (où vous enregistrez les audiences), vous devez utiliser le mapping de ciblage de profil que vous avez configuré et qui ne rejoint que le schéma Deep-Real : Compte client .
 
 
 
@@ -51,23 +51,23 @@ Dans les étapes suivantes, vous allez enregistrer l’audience que vous avez cr
 
 ## Dédupliquer le résultat
 
-1. Cliquez sur **+** **icône** après l’activité Modifier la dimension et sélectionnez l’activité **Déduplication** dans la liste des activités
+1. Cliquez sur l’icône **+** **icon** après l’activité Modifier la dimension et sélectionnez l’activité **Déduplication** dans la liste des activités
 
-   ![Ajoutez l’activité Déduplication après le changement de dimension](assets/save-the-audience-add-deduplication-activity.png)
+   ![Ajouter l’activité Déduplication après le changement de dimension](assets/save-the-audience-add-deduplication-activity.png)
 
 
 
 2. Mettez à jour le libellé de l’activité Déduplication sur `Dedup customer id`
 
-   ![Libellé de l’activité Déduplication défini sur ID client de déduplication](assets/save-the-audience-deduplication-label.png)
+   ![Libellé de l’activité Déduplication défini sur Dédupliquer l’ID client](assets/save-the-audience-deduplication-label.png)
 
 
 
-3. Cliquez maintenant sur le bouton **+ Ajouter un attribut** et sélectionnez le champ dans le schéma intitulé **ID du client**
+3. Cliquez maintenant sur le bouton **+ Ajouter un attribut** et sélectionnez le champ dans le schéma intitulé **ID de client**
 
    ![Bouton Ajouter un attribut pour l’activité Déduplication](assets/save-the-audience-add-attribute-button.png)
 
-   ![Champ ID du client sélectionné dans le schéma](assets/save-the-audience-select-customer-id-field.png)
+   Champ ![ID du client sélectionné dans le schéma](assets/save-the-audience-select-customer-id-field.png)
 
 
 
@@ -75,7 +75,7 @@ Dans les étapes suivantes, vous allez enregistrer l’audience que vous avez cr
    - **Doublons à conserver :** `1`
    - **Méthode de déduplication :** `Random selection`
 
-   ![Paramètres de déduplication avec doublons à conserver et méthode &#x200B;](assets/save-the-audience-deduplication-settings.png)
+   ![Paramètres de déduplication avec doublons à conserver et méthode](assets/save-the-audience-deduplication-settings.png)
 
    >[!NOTE]
    >
@@ -96,7 +96,7 @@ Dans les étapes suivantes, vous allez enregistrer l’audience que vous avez cr
    ![Ajouter l’activité Sauvegarde d’audience après déduplication](assets/save-the-audience-add-save-audience-activity.png)
 
 2. Dans le rail de droite, définissez les propriétés de l’activité sur ce qui suit :
-   - **Libellé de l’audience** : `Apple Upgrade Eligible Customer Accounts`
+   - **Libellé D’Audience** : `Apple Upgrade Eligible Customer Accounts`
    - **Champ de mappage de profil** : `dep-rel: Customer Account - customer id`
 
 ![Enregistrer les paramètres de champ de mappage de profil et de libellé d’audience](assets/save-the-audience-label-and-profile-mapping.png)
@@ -111,22 +111,22 @@ Dans les étapes suivantes, vous allez enregistrer l’audience que vous avez cr
 
 Par défaut, la clé primaire de la dimension de ciblage (c’est-à-dire l’ID du client) est ajoutée à l’audience sous forme de champ. Vous pouvez le voir en regardant dans la partie droite et en développant le champ.  Deux choses à noter :
 
-- Le champ **Audience Source** —> fait référence au champ provenant du schéma relationnel
-- **Champ cible de l’audience** —> nom du champ qui sera créé dans le cadre de l’enregistrement de l’audience
+- Le **champ d’audience Source** —> fait référence au champ provenant du schéma relationnel
+- **Champ d’audience cible** —> nom du champ qui sera créé dans le cadre de l’enregistrement de l’audience
 
-![Champ ID de client par défaut ajouté à l’activité Sauvegarde d’audience](assets/save-the-audience-default-field-added.png)
+![Le champ ID de client par défaut a été ajouté à l’activité Enregistrer l’audience](assets/save-the-audience-default-field-added.png)
 
 >[!NOTE]
 >
->Notez à quel point le champ Audience cible est `Dep_rel_customer_account_Customer_id`.  Vous devriez toujours changer cela pour quelque chose de plus lisible pour un spécialiste du marketing, sans excuses.
+>Notez à quel point le champ Audience cible est nommé `Dep_rel_customer_account_Customer_id`.  Vous devriez toujours changer cela pour quelque chose de plus lisible pour un spécialiste du marketing, sans excuses.
 
 
 
 ## Correction du champ d’audience par défaut
 
-1. Renommez le champ Audience cible par défaut **Customer\_ID** comme illustré ci-dessous :
+1. Renommez le champ Audience cible par défaut en **Customer\_ID** comme illustré ci-dessous :
 
-   ![Le champ Audience cible est renommé Customer_ID](assets/save-the-audience-field-renamed.png)
+   Le champ ![Audience cible a été renommé Customer_ID](assets/save-the-audience-field-renamed.png)
 
    >[!TIP]
    >
@@ -134,10 +134,10 @@ Par défaut, la clé primaire de la dimension de ciblage (c’est-à-dire l’ID
 
 
 
-2. Cliquez sur le bouton **Démarrer** pour exécuter le workflow. Votre workflow ressemble désormais à ceci, et les chiffres affichés sont les suivants :
+2. Cliquez sur le bouton **Démarrer** pour exécuter votre workflow. Votre workflow ressemble désormais à ceci, et les chiffres affichés sont les suivants :
    - Créer une audience : `65`
    - Convertir la ligne en compte : `65`
-   - Dédupliquer l’ID client : `46`
+   - Dédupliquer l’ID de client : `46`
 
 ![Exécution de test du workflow affichant les nombres de création, de conversion et de déduplication](assets/save-the-audience-test-run-counts.png)
 
@@ -155,7 +155,7 @@ Par défaut, la clé primaire de la dimension de ciblage (c’est-à-dire l’ID
 
 Que se passe-t-il si vous ne dédupliquez pas avant d’enregistrer l’audience ?  L’audience stockera-t-elle les 65 enregistrements ou uniquement les 46 ?
 
-![Enregistrer au préalable le scénario de défi d’audience sans déduplication « Enregistrer au préalable l’audience avec l’activité de déduplication »](assets/save-the-audience-challenge-without-dedup.png "Enregistrer au préalable l’audience avec l’activité de déduplication")
+![Enregistrer le scénario de défi d’audience sans déduplication au préalable « Enregistrer l’audience avec l’activité de déduplication au préalable »](assets/save-the-audience-challenge-without-dedup.png "Enregistrer l’audience avec l’activité de déduplication au préalable")
 
 
 
